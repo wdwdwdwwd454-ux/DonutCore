@@ -1,0 +1,18 @@
+SCOREBOARD:
+  ENABLED: true
+  TITLE-UPDATE-TICKS: 2
+  TEAM: "&#37BFF9🪓 &fTeam &#37BFF9%donut_team%"
+  TITLE:
+    - "  <#007CF9>&lDonutSMP</#00C6F9>  "
+
+  LINES:
+    - ""
+    - "&#00FC00&l$ &fMoney &#00FC00%donut_nicestMoney%"
+    - "&#A303F9★ &fShards &#A303F9%donut_nicestShards%"
+    - "&#FC0000🗡 &fKills &#FC0000%donut_kills%"
+    - "&#F97603☠ &fDeaths &#F97603%donut_deaths%"
+    - "&#00A4FC⌛ &fKeyall &#00A4FC%donut_keyall_countdown%"
+    - "&#FCE300⌚ &fPlaytime &#FCE300%donut_playtime%"
+    - "{team}"
+    - ""
+    - "&#A8A8A8NA East (&#00A4FC%donut_ping%&#A8A8A8)"

@@ -1,0 +1,369 @@
+# Feature toggles - enable/disable each DonutCore feature
+FEATURES:
+  HOMES: true
+  TEAMS: true
+  ECONOMY: true
+  SHOP: true
+  SELL: true
+  WARPS: true
+  TPA: true
+  RTP: true
+  BOUNTIES: true
+  SHARDS: true
+  SCOREBOARD: true
+  LEADERBOARDS: true
+  BILLFORD: true
+  SPAWN: true
+  AFK: true
+  PORTALS: true
+  PROGRESS: true
+  TOOLS: true
+
+LOCATIONS:
+  SPAWN-LOCATION: ""
+  AFK-LOCATION: ""
+
+# Settings
+SETTINGS:
+  CHAT-FORMAT: true
+  RESPAWN-ON-BED: false
+  TELEPORT-COUNTDOWN-MESSAGE: true
+  TELEPORT-COUNTDOWN-ACTIONBAR: true
+  CHAINMAIL-ON-RESPAWN: true
+  CHAINMAIL-RESPAWN-ITEMS:
+  - MATERIAL: STONE_SWORD
+    AMOUNT: 1
+  - MATERIAL: CHAINMAIL_HELMET
+    NAME: '&eChainmail Helmet'
+    AMOUNT: 1
+  - MATERIAL: CHAINMAIL_CHESTPLATE
+    NAME: '&eChainmail Chestplate'
+    AMOUNT: 1
+  - MATERIAL: CHAINMAIL_LEGGINGS
+    NAME: '&eChainmail Leggings'
+    AMOUNT: 1
+  - MATERIAL: CHAINMAIL_BOOTS
+    NAME: '&eChainmail Boots'
+    AMOUNT: 1
+  - MATERIAL: COOKED_BEEF
+    AMOUNT: 16
+  HOME-DEFAULT: 3 # Default slots
+  SHARDS-PER-KILL: 10
+  SHARDS-KILL-COOLDOWN: 120
+  SHARDS-KILL-MESSAGE: '&#A303F9+%amount% Shard'
+  SELL-MULTIPLIER: true
+  MONEY-PER-DEFAULT: 25000
+  SELL-MESSAGE: '&#6BF18D+%amount%'
+  SPAWN-MENU: true
+  AFK-MENU: true
+  WORTH-DEFAULT-VALUE: 1.0
+  # Player Settings
+  MOB-SPAWN-RADIUS: 50
+  MOB-SPAWN-BLACKLIST:
+  - ENEMY
+  - MONSTER
+  - SLIME
+  - BAT
+  PHANTOM-SPAWN-RADIUS: 40
+  DOUBLE-JUMP: true
+
+CHAT-FORMAT:
+  CHAT: '&f%prefix%%player%&7: &f%message%'
+  CLICK-COMMAND: /stats %player%
+  HOVER-LORE:
+  - '%prefix%%player%'
+  - '&7&m----------'
+  - '&#6BF18D&l$ &fᴍᴏɴᴇʏ &#6BF18D%money%'
+  - '&#FC0000⚔ &fᴋɪʟʟѕ &#FC0000%kills%'
+  - '&#FCE300⌚ &fᴘʟᴀʏᴛɪᴍᴇ &#FCE300%playtime%'
+  - '&#F97603☠ &fᴅᴇᴀᴛʜѕ &#F97603%deaths%'
+  - '&#A303F9★ &fѕʜᴀʀᴅѕ &#A303F9%shards%'
+  - '&7&m----------'
+  - '&7ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ѕᴛᴀᴛѕ'
+
+PROFILE:
+  ENABLED: true
+  SAVE-EVERY: 15 # In minutes
+  CONSOLE-MESSAGE: '&#37BFF9&l[Profile] &#6BF18D{profiles} &fprofiles were saved &#6BF18Dsuccessfully&f.'
+
+AFK-SYSTEM:
+  ENABLED: false
+  TIME: 180 # In seconds (3 minutes)
+  SPAWN-CUBOID-NAME: afk
+  MESSAGE: '&7You have been moved to the AFK area for being inactive in the spawn.'
+
+WORTH-LORE:
+  ENABLED: true
+  FORMAT: '&7Worth: &#6BF18D%amount%$'
+
+END-CRYSTAL:
+  ENABLED: true
+  DAMAGE: 2.0
+
+RESPAWN-ANCHOR:
+  ENABLED: true
+  DAMAGE: 2.0
+
+ENDER-CHEST:
+  SIX-ROW: false
+
+# Lunar client modules
+LUNAR-CLIENT:
+  RICH-PRESENCE:
+    ENABLED: false
+    UPDATE: 1 # In minutes
+    PLAYER-STATE: Playing
+    GAME-STATE: Playing
+    GAME-NAME: Economy
+    VARIANT: '%donut_username% ($%donut_nicestMoney%)'
+    WORLD-NAME: Economy
+  TEAM-VIEW:
+    ENABLED: true
+    UPDATE: 20 # In ticks: 20 = 1 sec
+
+SHARDS:
+  EVERY: 1 # In minutes
+  AMOUNT: 1 # shards
+  COUNTDOWN: '&7Next shard in: %timer%'
+  RECEIVED: '&#A303F9+%amount% Shard'
+  EVERYWHERE:
+    ENABLED: false
+    EVERY: 3
+    AMOUNT: 1
+    EXCLUDED-WORLDS:
+    - world
+    - world_end
+    - world_nether
+
+KEY-ALL:
+  ENABLED: true
+  EVERY: 60 # In minutes
+  COMMANDS:
+    - ""
+  MESSAGE:
+    - ""
+    - "#6BF18DYou received a reward!"
+    - "&#ff0000Thanks for playing on our server!"
+    - ""
+
+TEAM:
+  NAME-MIN-LENGTH: 4
+  NAME-MAX-LENGTH: 6
+  LIMIT-MEMBERS: 10
+  ALLY-DAMAGE-RANGE: 5.0
+  RESTRICTED-NAMES:
+  - boing
+  - nigger
+  - dick
+  - porn
+LEADERBOARD:
+  UPDATE: 10 # In minutes
+  NPC-REFRESH: 1 # In minutes
+
+TABLIST:
+  ENABLED: true
+  LUCKPERMS-PRIORITY: true
+  SHOW-TEAM-NAME: false
+  HEADER: |2
+
+    <#00ADFC>&lDonutSMP</#00FCFC>
+    &f%online% Players
+
+  FOOTER: |2
+
+       &#37BFF9/ᴅɪꜱᴄᴏʀᴅ  /ɢᴜɪᴅᴇ  /ꜱᴛᴏʀᴇ   
+CLEAR-LAG:
+  ENABLED: false
+  EVERY: 5 # In minutes
+  ANIMALS: true
+  MONSTERS: true
+  DROPPED-ITEMS: true
+  EXCLUDED-WORLDS:
+  - duels
+
+COMBAT-MANAGER:
+  ENABLED: true
+  COOLDOWN: 20 # In seconds
+  ACTION-BAR: '&fCombat: &#37BFF9{time}s'
+  # Get combat on:
+  ENDER-CRYSTAL: true
+  ENDER-PEARL: true
+  RESPAWN-ANCHOR: true
+  WIND-CHARGE: true
+  SPEAR: true
+  BLOCK-INTERACTIONS:
+    ENABLED: true
+    ITEMS:
+    - FIREWORK_ROCKET
+  ANTI-STASIS-CHAMBER:
+    ENABLED: false
+    MAX-DISTANCE: 500
+    PREVENT-WORLD-CHANGE: false
+  BLOCK-MESSAGE: '&cYou can''t use this command in your current status.'
+  BLOCK-COMMANDS:
+  - /spawn
+  - /afk
+  - /rtp
+  - /homes
+  - /tpa
+  EXCLUDED-WORLDS:
+  - duels
+
+RTP-ZONE:
+  ENABLED: false
+  EVERY: 30 # In seconds
+  TITLE: '&c&lʀᴛᴘ ᴢᴏɴᴇ'
+  SUB-TITLE: '&fTeleporting in %countdown%'
+  WORLD:
+    NAME: world
+    MIN-RADIUS: 500
+    MAX-RADIUS: 2000
+
+TELEPORT-COOLDOWN:
+  HOME: 5 # In seconds
+  TEAM-HOME: 5
+  SPAWN: 5
+  AFK: 5
+  TPA: 5
+  WARP: 5
+  RTP: 5
+
+BOUNTY:
+  EXCLUDED-WORLDS:
+  - duels
+
+AMETHYST-TOOLS:
+  EXCLUDED-WORLDS:
+  - spawn
+  - afk
+  PICKAXE:
+    PARTICLE:
+      NAME: FALLING_DUST
+      MATERIAL: PURPLE_CONCRETE_POWDER
+      AMOUNT: 10
+    DISABLED-BLOCKS:
+    - GRASS_BLOCK
+    - DIRT_PATH
+    - DIRT
+    - COARSE_DIRT
+    - ROOTED_DIRT
+    - CLAY
+    - FARMLAND
+    - SAND
+    - RED_SAND
+    - GRAVEL
+    - SPAWNER
+    NAME: '&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ᴅʀɪʟʟ'
+    LORE:
+    - '&79 Blocks Per Break'
+    - '&8Self Destruct'
+    - '&8{time}'
+    ENCHANTMENTS:
+    - MENDING:1
+    - EFFICIENCY:5
+    - UNBREAKING:3
+  AXE:
+    PARTICLE:
+      NAME: FALLING_DUST
+      MATERIAL: PURPLE_CONCRETE_POWDER
+      AMOUNT: 10
+    BLOCKS-LIMIT: 32
+    BREAK-LEAVES: true
+    NAME: '&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ᴛʀᴇᴇ ᴄʜᴏᴘᴘᴇʀ'
+    LORE:
+    - '&7Breaks Trees Instantly'
+    - '&8Self Destruct'
+    - '&8{time}'
+    ENCHANTMENTS:
+    - MENDING:1
+    - EFFICIENCY:5
+    - UNBREAKING:3
+    - SILK_TOUCH:1
+  SELLAXE:
+    PARTICLE:
+      NAME: FALLING_DUST
+      MATERIAL: PURPLE_CONCRETE_POWDER
+      AMOUNT: 10
+    NAME: '&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ѕᴇʟʟ ᴀxᴇ'
+    LORE:
+    - '&7Instantly Sells All Items in A Chest'
+    - '&8Self Destruct'
+    - '&8{time}'
+    ENCHANTMENTS:
+    - MENDING:1
+    - EFFICIENCY:5
+    - UNBREAKING:3
+  SHOVEL:
+    PARTICLE:
+      NAME: FALLING_DUST
+      MATERIAL: PURPLE_CONCRETE_POWDER
+      AMOUNT: 10
+    ALLOWED-BLOCKS:
+    - GRASS_BLOCK
+    - DIRT_PATH
+    - DIRT
+    - COARSE_DIRT
+    - ROOTED_DIRT
+    - CLAY
+    - FARMLAND
+    - SAND
+    - RED_SAND
+    - GRAVEL
+    NAME: '&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ѕʜᴏᴠᴇʟ'
+    LORE:
+    - '&79 Blocks Per Break'
+    - '&8Self Destruct'
+    - '&8{time}'
+    ENCHANTMENTS:
+    - MENDING:1
+    - EFFICIENCY:5
+    - UNBREAKING:3
+  BUCKET:
+    PARTICLE:
+      NAME: FALLING_DUST
+      MATERIAL: PURPLE_CONCRETE_POWDER
+      AMOUNT: 10
+    NAME: '&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ʙᴜᴄᴋᴇᴛ'
+    LORE:
+    - '&7Drains 27 Water At Once'
+    - '&8Self Destruct'
+    - '&8{time}'
+    ENCHANTMENTS: []
+
+COMMANDS:
+  BOUNTY: true
+  CUBOID: true
+  AFK: true
+  SHARDS: true
+  WARP: true
+  TEAM: true
+  BILLFORD: true
+  HOME: true # disables everything related with home commands
+  LEADERBOARDS: true
+  NIGHT-VISION: true
+  PHANTOM: true
+  RTP: true
+  SELL: true
+  SETTINGS: true
+  SHOP: true
+  SOCIAL: true # disables discord, twitter, media and store commands
+  SPAWN: true
+  STATS: true
+  TPA: true # disables everything related with tpa system
+  TPAUTO: true
+  FINDPLAYER: true
+  SHARDPAY: true
+  RULES: true
+  HELP: true
+  ENDERCHEST-SEE: true
+  SPAWN-STASH: true
+
+AFKTOOL:
+  ENABLED: true
+  REGION-POS1: ""
+  REGION-POS2: ""
+  SHARDS-EVERY-MINUTES: 1
+  SHARDS-AMOUNT: 1
+  COUNTDOWN-MESSAGE: "&#A303F9Next AFK shard in &f%seconds%s"
+  COUNTDOWN-ACTIONBAR: true
+  REWARD-MESSAGE: "&#A303F9+%amount% Shard"

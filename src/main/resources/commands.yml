@@ -1,0 +1,123 @@
+# DonutCore commands configuration
+# enabled: toggle command, permission: required node, aliases are in plugin.yml
+commands:
+  donutcore:
+    enabled: true
+    permission: "economy.admin"
+  balance:
+    enabled: true
+    permission: ""
+  pay:
+    enabled: true
+    permission: ""
+  sell:
+    enabled: true
+    permission: ""
+  worth:
+    enabled: true
+    permission: ""
+  eco:
+    enabled: true
+    permission: "economy.admin"
+  homes:
+    enabled: true
+    permission: ""
+  settings:
+    enabled: true
+    permission: ""
+  stats:
+    enabled: true
+    permission: ""
+  serverinfo:
+    enabled: true
+    permission: ""
+  rules:
+    enabled: true
+    permission: ""
+  media:
+    enabled: true
+    permission: ""
+  leaderboard:
+    enabled: true
+    permission: ""
+  shop:
+    enabled: true
+    permission: ""
+  home:
+    enabled: true
+    permission: ""
+  tpa:
+    enabled: true
+    permission: ""
+  tpahere:
+    enabled: true
+    permission: ""
+  tpaccept:
+    enabled: true
+    permission: ""
+  tpdeny:
+    enabled: true
+    permission: ""
+  tpcancel:
+    enabled: true
+    permission: ""
+  bounty:
+    enabled: true
+    permission: ""
+  billford:
+    enabled: true
+    permission: ""
+  afk:
+    enabled: true
+    permission: ""
+  spawn:
+    enabled: true
+    permission: ""
+  team:
+    enabled: true
+    permission: ""
+  confirm:
+    enabled: true
+    permission: ""
+  rtp:
+    enabled: true
+    permission: ""
+  warp:
+    enabled: true
+    permission: ""
+  progress:
+    enabled: true
+    permission: ""
+  shards:
+    enabled: true
+    permission: ""
+  shardpay:
+    enabled: true
+    permission: ""
+  findplayer:
+    enabled: true
+    permission: ""
+  tpauto:
+    enabled: true
+    permission: ""
+  nightvision:
+    enabled: true
+    permission: ""
+  phantom:
+    enabled: true
+    permission: ""
+  afktool:
+    enabled: true
+    permission: "economy.admin"
+  setspawn:
+    enabled: true
+    permission: "economy.admin"
+  setafk:
+    enabled: true
+    permission: "economy.admin"
+  ec:
+    enabled: true
+    permission: "economy.ec"
+  tools:
+    enabled: true
+    permission: "donutcore.tools.use"

@@ -1,0 +1,127 @@
+name: DonutCore
+version: 1.0.0
+main: com.donutcore.DonutCore
+api-version: '1.21'
+authors: [DonutCore]
+description: Donut-style survival core
+softdepend: [Vault]
+commands:
+  donutcore:
+    description: DonutCore administration
+    permission: economy.admin
+  balance:
+    aliases: [bal, money]
+  pay:
+    description: Pay another player
+  sell:
+    aliases: [sellall]
+  worth:
+    description: Check item worth
+  eco:
+    description: Admin economy controls
+    permission: economy.admin
+    usage: /eco <give|take> <player> <amount>
+  homes:
+    description: Open the homes menu
+  settings:
+    description: Open the player settings menu
+  stats:
+    description: View player statistics
+    usage: /stats [player]
+  serverinfo:
+    aliases: [menu, help]
+    description: Open the server information menu
+  rules:
+    description: Open the server rules menu
+  media:
+    description: Open the media rank menu
+  leaderboard:
+    aliases: [leaderboards, lb]
+    description: Open the leaderboards menu
+  shop:
+    description: Open the shop menu
+  home:
+    description: Manage your homes
+  tpa:
+    description: Teleport to a player
+  tpahere:
+    description: Teleport players to you
+  tpaccept:
+    description: Accept a teleport request
+  tpdeny:
+    description: Deny a teleport request
+  tpcancel:
+    description: Cancel teleport requests
+  bounty:
+    description: Manage bounties
+  billford:
+    description: Trade with Billford
+  afk:
+    description: Teleport to AFK areas
+  spawn:
+    description: Teleport to spawn areas
+  team:
+    description: Manage your team
+  confirm:
+    description: Confirm an action
+  rtp:
+    description: Random teleport
+  warp:
+    description: Warp command
+  progress:
+    description: View sell progress
+  shards:
+    description: View shards balance
+  shardpay:
+    description: Pay shards to a player
+  findplayer:
+    description: Find a player location
+  tpauto:
+    description: Toggle automatic TPA accept
+  nightvision:
+    aliases: [nv]
+    description: Toggle night vision
+  phantom:
+    description: Toggle phantom spawning setting
+  afktool:
+    description: Select AFK area with wooden axe
+    permission: economy.admin
+  setspawn:
+    description: Set spawn location
+    permission: economy.admin
+  setafk:
+    description: Set AFK teleport location
+    permission: economy.admin
+  ec:
+    aliases: [enderchest]
+    description: Open your ender chest
+    permission: economy.ec
+  tools:
+    aliases: [amethysttools, dt]
+    description: Amethyst tools
+    permission: donutcore.tools.use
+permissions:
+  donutcore.tools.use:
+    default: true
+  donutcore.tools.admin:
+    default: op
+  economy.admin:
+    default: op
+  economy.rtp.cooldown.*:
+    default: false
+  economy.home.slot.default:
+    default: true
+  economy.home.slot.2:
+    default: false
+  economy.home.slot.3:
+    default: false
+  economy.home.slot.4:
+    default: false
+  economy.home.slot.5:
+    default: false
+  economy.shards.everywhere.*:
+    default: false
+  economy.ec:
+    default: true
+  economy.afktool:
+    default: op

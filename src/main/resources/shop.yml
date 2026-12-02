@@ -1,0 +1,1281 @@
+CATEGORIES:
+  MENU-TITLE: "&8ѕʜᴏᴘ"
+  MENU-SIZE: 27
+
+  END:
+    MATERIAL: END_STONE
+    DISPLAY-NAME: "&#6BF18Dᴇɴᴅ"
+    SLOT: 11
+    LORE:
+      - "&fClick to view the end shop"
+    OPEN-MENU: "{end-menu}"
+
+  NETHER:
+    MATERIAL: NETHERRACK
+    DISPLAY-NAME: "&#6BF18Dɴᴇᴛʜᴇʀ"
+    SLOT: 12
+    LORE:
+      - "&fClick to view the nether shop"
+    OPEN-MENU: "{nether-menu}"
+
+  GEAR:
+    MATERIAL: TOTEM_OF_UNDYING
+    DISPLAY-NAME: "&#6BF18Dɢᴇᴀʀ"
+    SLOT: 13
+    LORE:
+      - "&fClick to view the gear shop"
+    OPEN-MENU: "{gear-menu}"
+
+  FOOD:
+    MATERIAL: COOKED_BEEF
+    DISPLAY-NAME: "&#6BF18Dꜰᴏᴏᴅ"
+    SLOT: 14
+    LORE:
+      - "&fClick to view the food shop"
+    OPEN-MENU: "{food-menu}"
+
+  SHARD:
+    MATERIAL: AMETHYST_SHARD
+    DISPLAY-NAME: "&#6BF18Dѕʜᴀʀᴅ ѕʜᴏᴘ"
+    SLOT: 15
+    LORE:
+      - "&fClick to view the shard shop"
+    OPEN-MENU: "{shard-menu}"
+
+  EXTRA-4:
+    ENABLED: true
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18Dѕᴘᴀᴡɴᴇʀѕ"
+    SLOT: 22
+    LORE:
+      - "&fClick to view the spawner shop"
+    OPEN-MENU: "{extra-4-menu}"
+
+  EXTRA-1:
+    ENABLED: true
+    MATERIAL: REDSTONE
+    DISPLAY-NAME: "&#6BF18Dʀᴇᴅѕᴛᴏɴᴇ"
+    SLOT: 3
+    LORE:
+      - "&fClick to view the redstone shop"
+    OPEN-MENU: "{extra-1-menu}"
+
+  EXTRA-2:
+    ENABLED: true
+    MATERIAL: GRASS_BLOCK
+    DISPLAY-NAME: "&#6BF18Dɴᴀᴛᴜʀᴀʟ ʙʟᴏᴄᴋѕ"
+    SLOT: 4
+    LORE:
+      - "&fClick to view the natural blocks shop"
+    OPEN-MENU: "{extra-2-menu}"
+
+  EXTRA-3:
+    ENABLED: true
+    MATERIAL: WHITE_CONCRETE
+    DISPLAY-NAME: "&#6BF18Dᴄᴏɴᴄʀᴇᴛᴇ"
+    SLOT: 5
+    LORE:
+      - "&fClick to view the concrete shop"
+    OPEN-MENU: "{extra-3-menu}"
+
+
+# =========================================================
+# END SHOP
+# =========================================================
+
+END-MENU:
+  CURRENCY: MONEY
+  TITLE: "&8ѕʜᴏᴘ - ᴇɴᴅ"
+  SIZE: 27
+
+  ENDER-CHEST-ITEM:
+    MATERIAL: ENDER_CHEST
+    DISPLAY-NAME: "&#6BF18DEnder Chest"
+    SLOT: 9
+    PRICE-PER-UNIT: 2500.0
+    LORE:
+      - "&fBuy price: #6BF18D$2,500"
+    COMMAND: ""
+
+  ENDER-PEARL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: ENDER_PEARL
+    DISPLAY-NAME: "&#6BF18DEnder Pearl"
+    SLOT: 10
+    PRICE-PER-UNIT: 75.0
+    LORE:
+      - "&fBuy price: #6BF18D$75"
+    COMMAND: ""
+
+  END-STONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: END_STONE
+    DISPLAY-NAME: "&#6BF18DEnd Stone"
+    SLOT: 11
+    PRICE-PER-UNIT: 8.0
+    LORE:
+      - "&fBuy price: #6BF18D$8"
+    COMMAND: ""
+
+  DRAGON-BREATH-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DRAGON_BREATH
+    DISPLAY-NAME: "&#6BF18DDragon's Breath"
+    SLOT: 12
+    PRICE-PER-UNIT: 1000.0
+    LORE:
+      - "&fBuy price: #6BF18D$1,000"
+    COMMAND: ""
+
+  END-ROD-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: END_ROD
+    DISPLAY-NAME: "&#6BF18DEnd Rod"
+    SLOT: 13
+    PRICE-PER-UNIT: 100.0
+    LORE:
+      - "&fBuy price: #6BF18D$100"
+
+  CHORUS-FRUIT-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: CHORUS_FRUIT
+    DISPLAY-NAME: "&#6BF18DChorus Fruit"
+    SLOT: 14
+    PRICE-PER-UNIT: 10.0
+    LORE:
+      - "&fBuy price: #6BF18D$10"
+
+  POPPED-CHORUS-FRUIT-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: POPPED_CHORUS_FRUIT
+    DISPLAY-NAME: "&#6BF18DPopped Chorus Fruit"
+    SLOT: 15
+    PRICE-PER-UNIT: 15.0
+    LORE:
+      - "&fBuy price: #6BF18D$15"
+
+  SHULKER-SHELL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SHULKER_SHELL
+    DISPLAY-NAME: "&#6BF18DShulker Shell"
+    SLOT: 16
+    PRICE-PER-UNIT: 350.0
+    LORE:
+      - "&fBuy price: #6BF18D$350"
+
+  SHULKER-BOX-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SHULKER_BOX
+    DISPLAY-NAME: "&#6BF18DShulker Box"
+    SLOT: 17
+    PRICE-PER-UNIT: 800.0
+    LORE:
+      - "&fBuy price: #6BF18D$800"
+
+
+# =========================================================
+# NETHER SHOP
+# =========================================================
+
+NETHER-MENU:
+  TITLE: "&8ѕʜᴏᴘ - ɴᴇᴛʜᴇʀ"
+  SIZE: 27
+
+  BLAZE-ROD-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: BLAZE_ROD
+    DISPLAY-NAME: "&#6BF18DBlaze Rod"
+    SLOT: 9
+    PRICE-PER-UNIT: 150
+    LORE:
+      - "&fBuy price: #6BF18D$150"
+
+  NETHER-WART-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: NETHER_WART
+    DISPLAY-NAME: "&#6BF18DNether Wart"
+    SLOT: 10
+    PRICE-PER-UNIT: 15
+    LORE:
+      - "&fBuy price: #6BF18D$15"
+
+  GLOWSTONE-DUST-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: GLOWSTONE_DUST
+    DISPLAY-NAME: "&#6BF18DGlowstone Dust"
+    SLOT: 11
+    PRICE-PER-UNIT: 15
+    LORE:
+      - "&fBuy price: #6BF18D$15"
+
+  MAGMA-CREAM-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: MAGMA_CREAM
+    DISPLAY-NAME: "&#6BF18DMagma Cream"
+    SLOT: 12
+    PRICE-PER-UNIT: 15
+    LORE:
+      - "&fBuy price: #6BF18D$15"
+
+  GHAST-TEAR-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: GHAST_TEAR
+    DISPLAY-NAME: "&#6BF18DGhast Tear"
+    SLOT: 13
+    PRICE-PER-UNIT: 350
+    LORE:
+      - "&fBuy price: #6BF18D$350"
+
+  NETHER-QUARTZ-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: QUARTZ
+    DISPLAY-NAME: "&#6BF18DNether Quartz"
+    SLOT: 14
+    PRICE-PER-UNIT: 15
+    LORE:
+      - "&fBuy price: #6BF18D$15"
+
+  SOUL-SAND-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SOUL_SAND
+    DISPLAY-NAME: "&#6BF18DSoul Sand"
+    SLOT: 15
+    PRICE-PER-UNIT: 50
+    LORE:
+      - "&fBuy price: #6BF18D$50"
+
+  MAGMA-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: MAGMA_BLOCK
+    DISPLAY-NAME: "&#6BF18DMagma Block"
+    SLOT: 16
+    PRICE-PER-UNIT: 35
+    LORE:
+      - "&fBuy price: #6BF18D$35"
+
+  CRYING-OBSIDIAN-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: CRYING_OBSIDIAN
+    DISPLAY-NAME: "&#6BF18DCrying Obsidian"
+    SLOT: 17
+    PRICE-PER-UNIT: 150
+    LORE:
+      - "&fBuy price: #6BF18D$150"
+
+
+# =========================================================
+# GEAR SHOP
+# =========================================================
+
+GEAR-MENU:
+  TITLE: "&8ɢᴇᴀʀ - ѕʜᴏᴘ"
+  SIZE: 27
+
+  OBSIDIAN-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: OBSIDIAN
+    DISPLAY-NAME: "&#6BF18DObsidian"
+    SLOT: 9
+    PRICE-PER-UNIT: 100
+    LORE:
+      - "&fBuy price: #6BF18D$100"
+
+  END-CRYSTAL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: END_CRYSTAL
+    DISPLAY-NAME: "&#6BF18DEnd Crystal"
+    SLOT: 10
+    PRICE-PER-UNIT: 350
+    LORE:
+      - "&fBuy price: #6BF18D$350"
+
+  RESPAWN-ANCHOR-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: RESPAWN_ANCHOR
+    DISPLAY-NAME: "&#6BF18DRespawn Anchor"
+    SLOT: 11
+    PRICE-PER-UNIT: 1000
+    LORE:
+      - "&fBuy price: #6BF18D$1,000"
+
+  GLOWSTONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: GLOWSTONE
+    DISPLAY-NAME: "&#6BF18DGlowstone"
+    SLOT: 12
+    PRICE-PER-UNIT: 100
+    LORE:
+      - "&fBuy price: #6BF18D$100"
+
+  TOTEM-OF-UNDYING-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: TOTEM_OF_UNDYING
+    DISPLAY-NAME: "&#6BF18DTotem of Undying"
+    SLOT: 13
+    PRICE-PER-UNIT: 1250
+    LORE:
+      - "&fBuy price: #6BF18D$1,250"
+
+  ENDER-PEARL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: ENDER_PEARL
+    DISPLAY-NAME: "&#6BF18DEnder Pearl"
+    SLOT: 14
+    PRICE-PER-UNIT: 75
+    LORE:
+      - "&fBuy price: #6BF18D$75"
+
+  GOLDEN-APPLE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: GOLDEN_APPLE
+    DISPLAY-NAME: "&#6BF18DGolden Apple"
+    SLOT: 15
+    PRICE-PER-UNIT: 250
+    LORE:
+      - "&fBuy price: #6BF18D$250"
+
+  BOTTLE-O-ENCHANTING-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: EXPERIENCE_BOTTLE
+    DISPLAY-NAME: "&#6BF18DBottle O' Enchanting"
+    SLOT: 16
+    PRICE-PER-UNIT: 100
+    LORE:
+      - "&fBuy price: #6BF18D$100"
+
+  FIREWORK-ROCKET-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: FIREWORK_ROCKET
+    DISPLAY-NAME: "&#6BF18DFirework Rocket"
+    SLOT: 17
+    PRICE-PER-UNIT: 150
+    LORE:
+      - "&fBuy price: #6BF18D$150"
+
+  DIAMOND-HELMET-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DIAMOND_HELMET
+    DISPLAY-NAME: "&#6BF18Dᴇɴᴄʜᴀɴᴛᴇᴅ ᴅɪᴀᴍᴏɴᴅ ʜᴇʟᴍᴇᴛ"
+    SLOT: 20
+    PRICE-PER-UNIT: 1000000
+    LORE:
+      - "&fBuy price: #6BF18D$1,000,000"
+    ENCHANTMENTS:
+      - "PROTECTION:3"
+      - "BLAST_PROTECTION:3"
+
+  DIAMOND-CHESTPLATE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DIAMOND_CHESTPLATE
+    DISPLAY-NAME: "&#6BF18Dᴇɴᴄʜᴀɴᴛᴇᴅ ᴅɪᴀᴍᴏɴᴅ ᴄʜᴇѕᴛᴘʟᴀᴛᴇ"
+    SLOT: 21
+    PRICE-PER-UNIT: 1000000
+    LORE:
+      - "&fBuy price: #6BF18D$1,000,000"
+    ENCHANTMENTS:
+      - "PROTECTION:3"
+      - "BLAST_PROTECTION:3"
+
+  DIAMOND-LEGGINGS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DIAMOND_LEGGINGS
+    DISPLAY-NAME: "&#6BF18Dᴇɴᴄʜᴀɴᴛᴇᴅ ᴅɪᴀᴍᴏɴᴅ ʟᴇɢɢɪɴɢѕ"
+    SLOT: 22
+    PRICE-PER-UNIT: 1000000
+    LORE:
+      - "&fBuy price: #6BF18D$1,000,000"
+    ENCHANTMENTS:
+      - "PROTECTION:3"
+      - "BLAST_PROTECTION:3"
+
+  DIAMOND-BOOTS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DIAMOND_BOOTS
+    DISPLAY-NAME: "&#6BF18Dᴇɴᴄʜᴀɴᴛᴇᴅ ᴅɪᴀᴍᴏɴᴅ ʙᴏᴏᴛѕ"
+    SLOT: 23
+    PRICE-PER-UNIT: 1000000
+    LORE:
+      - "&fBuy price: #6BF18D$1,000,000"
+    ENCHANTMENTS:
+      - "PROTECTION:3"
+      - "BLAST_PROTECTION:3"
+
+  DIAMOND-SWORD-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DIAMOND_SWORD
+    DISPLAY-NAME: "&#6BF18Dᴇɴᴄʜᴀɴᴛᴇᴅ ᴅɪᴀᴍᴏɴᴅ ѕᴡᴏʀᴅ"
+    SLOT: 24
+    PRICE-PER-UNIT: 150000
+    LORE:
+      - "&fBuy price: #6BF18D$150,000"
+    ENCHANTMENTS:
+      - "SHARPNESS:3"
+
+
+# =========================================================
+# FOOD SHOP
+# =========================================================
+
+FOOD-MENU:
+  TITLE: "&8ꜰᴏᴏᴅ - ѕʜᴏᴘ"
+  SIZE: 27
+
+  POTATO-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: POTATO
+    DISPLAY-NAME: "&#6BF18DPotato"
+    SLOT: 9
+    PRICE-PER-UNIT: 75
+    LORE:
+      - "&fBuy price: #6BF18D$75"
+
+  SWEET-BERRIES-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SWEET_BERRIES
+    DISPLAY-NAME: "&#6BF18DSweet Berries"
+    SLOT: 10
+    PRICE-PER-UNIT: 50
+    LORE:
+      - "&fBuy price: #6BF18D$50"
+
+  MELON-SLICE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: MELON_SLICE
+    DISPLAY-NAME: "&#6BF18DMelon Slice"
+    SLOT: 11
+    PRICE-PER-UNIT: 10
+    LORE:
+      - "&fBuy price: #6BF18D$10"
+
+  CARROT-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: CARROT
+    DISPLAY-NAME: "&#6BF18DCarrot"
+    SLOT: 12
+    PRICE-PER-UNIT: 65
+    LORE:
+      - "&fBuy price: #6BF18D$65"
+
+  APPLE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: APPLE
+    DISPLAY-NAME: "&#6BF18DApple"
+    SLOT: 13
+    PRICE-PER-UNIT: 25
+    LORE:
+      - "&fBuy price: #6BF18D$25"
+
+  COOKED-CHICKEN-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: COOKED_CHICKEN
+    DISPLAY-NAME: "&#6BF18DChicken"
+    SLOT: 14
+    PRICE-PER-UNIT: 30
+    LORE:
+      - "&fBuy price: #6BF18D$30"
+
+  STEAK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: COOKED_BEEF
+    DISPLAY-NAME: "&#6BF18DSteak"
+    SLOT: 15
+    PRICE-PER-UNIT: 35
+    LORE:
+      - "&fBuy price: #6BF18D$35"
+
+  GOLDEN-CARROT-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: GOLDEN_CARROT
+    DISPLAY-NAME: "&#6BF18DGolden Carrot"
+    SLOT: 16
+    PRICE-PER-UNIT: 50
+    LORE:
+      - "&fBuy price: #6BF18D$50"
+
+  GOLDEN-APPLE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: GOLDEN_APPLE
+    DISPLAY-NAME: "&#6BF18DGolden Apple"
+    SLOT: 17
+    PRICE-PER-UNIT: 250
+    LORE:
+      - "&fBuy price: #6BF18D$250"
+
+
+# =========================================================
+# EXTRA 4 - SPAWNER SHOP
+# =========================================================
+
+EXTRA-4-MENU:
+  TITLE: "&8ѕʜᴏᴘ - ѕᴘᴀᴡɴᴇʀѕ"
+  SIZE: 27
+
+  PIG-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DPig Spawner"
+    SLOT: 9
+    PRICE-PER-UNIT: 250000
+    LORE:
+      - "&ePig"
+      - "&fBuy price: #6BF18D$250,000"
+    COMMAND: "spawner give {username} pig {amount}"
+    GIVE-ITEM: false
+
+  COW-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DCow Spawner"
+    SLOT: 10
+    PRICE-PER-UNIT: 400000
+    LORE:
+      - "&eCow"
+      - "&fBuy price: #6BF18D$400,000"
+    COMMAND: "spawner give {username} cow {amount}"
+    GIVE-ITEM: false
+
+  ZOMBIE-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DZombie Spawner"
+    SLOT: 11
+    PRICE-PER-UNIT: 600000
+    LORE:
+      - "&eZombie"
+      - "&fBuy price: #6BF18D$600,000"
+    COMMAND: "spawner give {username} zombie {amount}"
+    GIVE-ITEM: false
+
+  SPIDER-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DSpider Spawner"
+    SLOT: 12
+    PRICE-PER-UNIT: 900000
+    LORE:
+      - "&eSpider"
+      - "&fBuy price: #6BF18D$900,000"
+    COMMAND: "spawner give {username} spider {amount}"
+    GIVE-ITEM: false
+
+  SKELETON-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DSkeleton Spawner"
+    SLOT: 13
+    PRICE-PER-UNIT: 2500000
+    LORE:
+      - "&eSkeleton"
+      - "&fBuy price: #6BF18D$2,500,000"
+    COMMAND: "spawner give {username} skeleton {amount}"
+    GIVE-ITEM: false
+
+  CREEPER-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DCreeper Spawner"
+    SLOT: 14
+    PRICE-PER-UNIT: 1200000
+    LORE:
+      - "&eCreeper"
+      - "&fBuy price: #6BF18D$1,200,000"
+    COMMAND: "spawner give {username} creeper {amount}"
+    GIVE-ITEM: false
+
+  ZOMBIFIED-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DZombified Piglin Spawner"
+    SLOT: 15
+    PRICE-PER-UNIT: 1500000
+    LORE:
+      - "&eZombified Piglin"
+      - "&fBuy price: #6BF18D$1,500,000"
+    COMMAND: "spawner give {username} piglin {amount}"
+    GIVE-ITEM: false
+
+  BLAZE-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DBlaze Spawner"
+    SLOT: 16
+    PRICE-PER-UNIT: 2500000
+    LORE:
+      - "&eBlaze"
+      - "&fBuy price: #6BF18D$2,500,000"
+    COMMAND: "spawner give {username} blaze {amount}"
+    GIVE-ITEM: false
+
+  GOLEM-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DIron Golem Spawner"
+    SLOT: 17
+    PRICE-PER-UNIT: 2500000
+    LORE:
+      - "&eIron Golem"
+      - "&fBuy price: #6BF18D$2,500,000"
+    COMMAND: "spawner give {username} iron_golem {amount}"
+    GIVE-ITEM: false
+
+
+# =========================================================
+# EXTRA 1 - REDSTONE SHOP
+# =========================================================
+
+EXTRA-1-MENU:
+  TITLE: "&8ʀᴇᴅѕᴛᴏɴᴇ - ѕʜᴏᴘ"
+  SIZE: 36
+  BACK-BUTTON-SLOT: 27
+
+  REDSTONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: REDSTONE
+    DISPLAY-NAME: "&#6BF18DRedstone Dust"
+    SLOT: 9
+    PRICE-PER-UNIT: 250
+    LORE:
+      - "&fBuy price: #6BF18D$250"
+
+  PISTON-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: PISTON
+    DISPLAY-NAME: "&#6BF18DPiston"
+    SLOT: 10
+    PRICE-PER-UNIT: 350
+    LORE:
+      - "&fBuy price: #6BF18D$350"
+
+  STICKY-PISTON-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: STICKY_PISTON
+    DISPLAY-NAME: "&#6BF18DSticky Piston"
+    SLOT: 11
+    PRICE-PER-UNIT: 500
+    LORE:
+      - "&fBuy price: #6BF18D$500"
+
+  OBSERVER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: OBSERVER
+    DISPLAY-NAME: "&#6BF18DObserver"
+    SLOT: 12
+    PRICE-PER-UNIT: 550
+    LORE:
+      - "&fBuy price: #6BF18D$550"
+
+  HOPPER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: HOPPER
+    DISPLAY-NAME: "&#6BF18DHopper"
+    SLOT: 13
+    PRICE-PER-UNIT: 750
+    LORE:
+      - "&fBuy price: #6BF18D$750"
+
+  CRAFTER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: CRAFTER
+    DISPLAY-NAME: "&#6BF18DCrafter"
+    SLOT: 14
+    PRICE-PER-UNIT: 750
+    LORE:
+      - "&fBuy price: #6BF18D$750"
+
+  COMPARATOR-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: COMPARATOR
+    DISPLAY-NAME: "&#6BF18DComparator"
+    SLOT: 15
+    PRICE-PER-UNIT: 400
+    LORE:
+      - "&fBuy price: #6BF18D$400"
+
+  REPEATER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: REPEATER
+    DISPLAY-NAME: "&#6BF18DRepeater"
+    SLOT: 16
+    PRICE-PER-UNIT: 350
+    LORE:
+      - "&fBuy price: #6BF18D$350"
+
+  DISPENSER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DISPENSER
+    DISPLAY-NAME: "&#6BF18DDispenser"
+    SLOT: 17
+    PRICE-PER-UNIT: 600
+    LORE:
+      - "&fBuy price: #6BF18D$600"
+
+  ICE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: ICE
+    DISPLAY-NAME: "&#6BF18DIce"
+    SLOT: 5
+    PRICE-PER-UNIT: 300
+    LORE:
+      - "&fBuy price: #6BF18D$300"
+
+  PACKED-ICE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: PACKED_ICE
+    DISPLAY-NAME: "&#6BF18DPacked Ice"
+    SLOT: 4
+    PRICE-PER-UNIT: 500
+    LORE:
+      - "&fBuy price: #6BF18D$500"
+
+  BLUE-ICE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: BLUE_ICE
+    DISPLAY-NAME: "&#6BF18DBlue Ice"
+    SLOT: 3
+    PRICE-PER-UNIT: 750
+    LORE:
+      - "&fBuy price: #6BF18D$750"
+
+  WHITE-GLASS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: WHITE_STAINED_GLASS
+    DISPLAY-NAME: "&#6BF18DWhite Glass"
+    SLOT: 21
+    PRICE-PER-UNIT: 500
+    LORE:
+      - "&fBuy price: #6BF18D$500"
+
+  LIGHT-BLUE-GLASS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: LIGHT_BLUE_STAINED_GLASS
+    DISPLAY-NAME: "&#6BF18DLight Blue Glass"
+    SLOT: 22
+    PRICE-PER-UNIT: 600
+    LORE:
+      - "&fBuy price: #6BF18D$600"
+
+  CYAN-GLASS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: CYAN_STAINED_GLASS
+    DISPLAY-NAME: "&#6BF18DCyan Glass"
+    SLOT: 23
+    PRICE-PER-UNIT: 750
+    LORE:
+      - "&fBuy price: #6BF18D$750"
+
+  GLOW-LICHEN-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: GLOW_LICHEN
+    DISPLAY-NAME: "&#6BF18DGlow Lichen"
+    SLOT: 24
+    PRICE-PER-UNIT: 300
+    LORE:
+      - "&fBuy price: #6BF18D$300"
+
+  DROPPER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DROPPER
+    DISPLAY-NAME: "&#6BF18DDropper"
+    SLOT: 0
+    PRICE-PER-UNIT: 600
+    LORE:
+      - "&fBuy price: #6BF18D$600"
+
+  SLIME-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SLIME_BLOCK
+    DISPLAY-NAME: "&#6BF18DSlime Block"
+    SLOT: 1
+    PRICE-PER-UNIT: 750
+    LORE:
+      - "&fBuy price: #6BF18D$750"
+
+  HONEY-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: HONEY_BLOCK
+    DISPLAY-NAME: "&#6BF18DHoney Block"
+    SLOT: 2
+    PRICE-PER-UNIT: 750
+    LORE:
+      - "&fBuy price: #6BF18D$750"
+
+  LIGHT-WEIGHTED-PRESSURE-PLATE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: LIGHT_WEIGHTED_PRESSURE_PLATE
+    DISPLAY-NAME: "&#6BF18DLight Weighted Pressure Plate"
+    SLOT: 6
+    PRICE-PER-UNIT: 250
+    LORE:
+      - "&fBuy price: #6BF18D$250"
+
+  REDSTONE-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: REDSTONE_BLOCK
+    DISPLAY-NAME: "&#6BF18DRedstone Block"
+    SLOT: 7
+    PRICE-PER-UNIT: 500
+    LORE:
+      - "&fBuy price: #6BF18D$500"
+
+  NOTE-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: NOTE_BLOCK
+    DISPLAY-NAME: "&#6BF18DNote Block"
+    SLOT: 8
+    PRICE-PER-UNIT: 400
+    LORE:
+      - "&fBuy price: #6BF18D$400"
+
+  LEVER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: LEVER
+    DISPLAY-NAME: "&#6BF18DLever"
+    SLOT: 20
+    PRICE-PER-UNIT: 100
+    LORE:
+      - "&fBuy price: #6BF18D$100"
+
+  SMOKER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SMOKER
+    DISPLAY-NAME: "&#6BF18DSmoker"
+    SLOT: 31
+    PRICE-PER-UNIT: 150
+    LORE:
+      - "&fBuy price: #6BF18D$150"
+
+
+# =========================================================
+# EXTRA 2 - NATURAL SHOP
+# =========================================================
+
+EXTRA-2-MENU:
+  TITLE: "&8ɴᴀᴛᴜʀᴀʟ - ѕʜᴏᴘ"
+  SIZE: 27
+  BACK-BUTTON-SLOT: 18
+
+  BONE-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: BONE_BLOCK
+    DISPLAY-NAME: "&#6BF18DBone Block"
+    SLOT: 0
+    PRICE-PER-UNIT: 350
+    LORE:
+      - "&fBuy price: #6BF18D$350"
+
+  BONE-MEAL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: BONE_MEAL
+    DISPLAY-NAME: "&#6BF18DBone Meal"
+    SLOT: 1
+    PRICE-PER-UNIT: 300
+    LORE:
+      - "&fBuy price: #6BF18D$300"
+
+  OAK-LEAVES-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: OAK_LEAVES
+    DISPLAY-NAME: "&#6BF18DOak Leaves"
+    SLOT: 2
+    PRICE-PER-UNIT: 250
+    LORE:
+      - "&fBuy price: #6BF18D$250"
+
+  SPRUCE-LEAVES-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPRUCE_LEAVES
+    DISPLAY-NAME: "&#6BF18DSpruce Leaves"
+    SLOT: 3
+    PRICE-PER-UNIT: 260
+    LORE:
+      - "&fBuy price: #6BF18D$260"
+
+  FLOWER-POT-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: FLOWER_POT
+    DISPLAY-NAME: "&#6BF18DFlower Pot"
+    SLOT: 4
+    PRICE-PER-UNIT: 280
+    LORE:
+      - "&fBuy price: #6BF18D$280"
+
+  FERN-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: FERN
+    DISPLAY-NAME: "&#6BF18DFern"
+    SLOT: 5
+    PRICE-PER-UNIT: 250
+    LORE:
+      - "&fBuy price: #6BF18D$250"
+
+  VINE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: VINE
+    DISPLAY-NAME: "&#6BF18DVines"
+    SLOT: 6
+    PRICE-PER-UNIT: 300
+    LORE:
+      - "&fBuy price: #6BF18D$300"
+
+  MOSS-CARPET-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: MOSS_CARPET
+    DISPLAY-NAME: "&#6BF18DMoss Carpet"
+    SLOT: 7
+    PRICE-PER-UNIT: 320
+    LORE:
+      - "&fBuy price: #6BF18D$320"
+
+  AZALEA-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: AZALEA
+    DISPLAY-NAME: "&#6BF18DAzalea"
+    SLOT: 8
+    PRICE-PER-UNIT: 330
+    LORE:
+      - "&fBuy price: #6BF18D$330"
+
+  DIRT-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DIRT
+    DISPLAY-NAME: "&#6BF18DDirt"
+    SLOT: 10
+    PRICE-PER-UNIT: 250
+    LORE:
+      - "&fBuy price: #6BF18D$250"
+
+  GRASS-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: GRASS_BLOCK
+    DISPLAY-NAME: "&#6BF18DGrass Block"
+    SLOT: 11
+    PRICE-PER-UNIT: 260
+    LORE:
+      - "&fBuy price: #6BF18D$260"
+
+  STONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: STONE
+    DISPLAY-NAME: "&#6BF18DStone"
+    SLOT: 12
+    PRICE-PER-UNIT: 270
+    LORE:
+      - "&fBuy price: #6BF18D$270"
+
+  COBBLESTONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: COBBLESTONE
+    DISPLAY-NAME: "&#6BF18DCobblestone"
+    SLOT: 13
+    PRICE-PER-UNIT: 280
+    LORE:
+      - "&fBuy price: #6BF18D$280"
+
+  GLASS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: GLASS
+    DISPLAY-NAME: "&#6BF18DGlass"
+    SLOT: 14
+    PRICE-PER-UNIT: 300
+    LORE:
+      - "&fBuy price: #6BF18D$300"
+
+  IRON-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: IRON_BLOCK
+    DISPLAY-NAME: "&#6BF18DIron Block"
+    SLOT: 15
+    PRICE-PER-UNIT: 350
+    LORE:
+      - "&fBuy price: #6BF18D$350"
+
+  OAK-LOG-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: OAK_LOG
+    DISPLAY-NAME: "&#6BF18DOak Log"
+    SLOT: 16
+    PRICE-PER-UNIT: 310
+    LORE:
+      - "&fBuy price: #6BF18D$310"
+
+  SPRUCE-LOG-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SPRUCE_LOG
+    DISPLAY-NAME: "&#6BF18DSpruce Log"
+    SLOT: 25
+    PRICE-PER-UNIT: 320
+    LORE:
+      - "&fBuy price: #6BF18D$320"
+
+  DEEPSLATE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DEEPSLATE
+    DISPLAY-NAME: "&#6BF18DDeepslate"
+    SLOT: 19
+    PRICE-PER-UNIT: 320
+    LORE:
+      - "&fBuy price: #6BF18D$320"
+
+  SAND-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SAND
+    DISPLAY-NAME: "&#6BF18DSand"
+    SLOT: 20
+    PRICE-PER-UNIT: 290
+    LORE:
+      - "&fBuy price: #6BF18D$290"
+
+  SANDSTONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: SANDSTONE
+    DISPLAY-NAME: "&#6BF18DSandstone"
+    SLOT: 21
+    PRICE-PER-UNIT: 300
+    LORE:
+      - "&fBuy price: #6BF18D$300"
+
+  BRICKS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: BRICKS
+    DISPLAY-NAME: "&#6BF18DBricks"
+    SLOT: 22
+    PRICE-PER-UNIT: 340
+    LORE:
+      - "&fBuy price: #6BF18D$340"
+
+  QUARTZ-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: QUARTZ_BLOCK
+    DISPLAY-NAME: "&#6BF18DQuartz Block"
+    SLOT: 23
+    PRICE-PER-UNIT: 350
+    LORE:
+      - "&fBuy price: #6BF18D$350"
+
+  MOSS-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: MOSS_BLOCK
+    DISPLAY-NAME: "&#6BF18DMoss Block"
+    SLOT: 24
+    PRICE-PER-UNIT: 350
+    LORE:
+      - "&fBuy price: #6BF18D$350"
+
+
+# =========================================================
+# EXTRA 3 - CONCRETE SHOP
+# =========================================================
+
+EXTRA-3-MENU:
+  TITLE: "&8ᴄᴏɴᴄʀᴇᴛᴇ - ѕʜᴏᴘ"
+  SIZE: 27
+  BACK-BUTTON-SLOT: 18
+
+  WHITE-CONCRETE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: WHITE_CONCRETE
+    DISPLAY-NAME: "&#6BF18DWhite Concrete"
+    SLOT: 9
+    PRICE-PER-UNIT: 20
+    LORE:
+      - "&fBuy price: #6BF18D$20"
+
+  ORANGE-CONCRETE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: ORANGE_CONCRETE
+    DISPLAY-NAME: "&#6BF18DOrange Concrete"
+    SLOT: 10
+    PRICE-PER-UNIT: 20
+    LORE:
+      - "&fBuy price: #6BF18D$20"
+
+  MAGENTA-CONCRETE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: MAGENTA_CONCRETE
+    DISPLAY-NAME: "&#6BF18DMagenta Concrete"
+    SLOT: 11
+    PRICE-PER-UNIT: 20
+    LORE:
+      - "&fBuy price: #6BF18D$20"
+
+  LIGHT-BLUE-CONCRETE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: LIGHT_BLUE_CONCRETE
+    DISPLAY-NAME: "&#6BF18DLight Blue Concrete"
+    SLOT: 12
+    PRICE-PER-UNIT: 20
+    LORE:
+      - "&fBuy price: #6BF18D$20"
+
+  YELLOW-CONCRETE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: YELLOW_CONCRETE
+    DISPLAY-NAME: "&#6BF18DYellow Concrete"
+    SLOT: 13
+    PRICE-PER-UNIT: 20
+    LORE:
+      - "&fBuy price: #6BF18D$20"
+
+  LIME-CONCRETE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: LIME_CONCRETE
+    DISPLAY-NAME: "&#6BF18DLime Concrete"
+    SLOT: 14
+    PRICE-PER-UNIT: 20
+    LORE:
+      - "&fBuy price: #6BF18D$20"
+
+  PINK-CONCRETE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: PINK_CONCRETE
+    DISPLAY-NAME: "&#6BF18DPink Concrete"
+    SLOT: 15
+    PRICE-PER-UNIT: 20
+    LORE:
+      - "&fBuy price: #6BF18D$20"
+
+  GRAY-CONCRETE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: GRAY_CONCRETE
+    DISPLAY-NAME: "&#6BF18DGray Concrete"
+    SLOT: 16
+    PRICE-PER-UNIT: 20
+    LORE:
+      - "&fBuy price: #6BF18D$20"
+
+  BLACK-CONCRETE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: BLACK_CONCRETE
+    DISPLAY-NAME: "&#6BF18DBlack Concrete"
+    SLOT: 17
+    PRICE-PER-UNIT: 20
+    LORE:
+      - "&fBuy price: #6BF18D$20"
+
+
+# =========================================================
+# SHARD SHOP
+# =========================================================
+
+SHARD-MENU:
+  TITLE: "&8ѕʜᴀʀᴅ - ѕʜᴏᴘ"
+  SIZE: 27
+
+  PIG-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DPig Spawner"
+    SLOT: 9
+    PRICE-PER-UNIT: 250.0
+    LORE:
+      - "&ePig"
+      - "&fBuy price: &d250x &lShards"
+    COMMAND: "spawner give {username} pig {amount}"
+    GIVE-ITEM: false
+
+  COW-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DCow Spawner"
+    SLOT: 10
+    PRICE-PER-UNIT: 350.0
+    LORE:
+      - "&eCow"
+      - "&fBuy price: &d350x &lShards"
+    COMMAND: "spawner give {username} cow {amount}"
+    GIVE-ITEM: false
+
+  ZOMBIE-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DZombie Spawner"
+    SLOT: 11
+    PRICE-PER-UNIT: 400.0
+    LORE:
+      - "&eZombie"
+      - "&fBuy price: &d400x &lShards"
+    COMMAND: "spawner give {username} zombie {amount}"
+    GIVE-ITEM: false
+
+  SPIDER-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DSpider Spawner"
+    SLOT: 12
+    PRICE-PER-UNIT: 750.0
+    LORE:
+      - "&eSpider"
+      - "&fBuy price: &d750x &lShards"
+    COMMAND: "spawner give {username} spider {amount}"
+    GIVE-ITEM: false
+
+  SKELETON-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DSkeleton Spawner"
+    SLOT: 13
+    PRICE-PER-UNIT: 500.0
+    LORE:
+      - "&eSkeleton"
+      - "&fBuy price: &d500x &lShards"
+    COMMAND: "spawner give {username} skeleton {amount}"
+    GIVE-ITEM: false
+
+  CREEPER-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DCreeper Spawner"
+    SLOT: 14
+    PRICE-PER-UNIT: 625.0
+    LORE:
+      - "&eCreeper"
+      - "&fBuy price: &d625x &lShards"
+    COMMAND: "spawner give {username} creeper {amount}"
+    GIVE-ITEM: false
+
+  ZOMBIFIED-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DZombified Piglin Spawner"
+    SLOT: 15
+    PRICE-PER-UNIT: 750.0
+    LORE:
+      - "&eZombified Piglin"
+      - "&fBuy price: &d750x &lShards"
+    COMMAND: "spawner give {username} piglin {amount}"
+    GIVE-ITEM: false
+
+  BLAZE-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DBlaze Spawner"
+    SLOT: 16
+    PRICE-PER-UNIT: 1000.0
+    LORE:
+      - "&eBlaze"
+      - "&fBuy price: &d1000x &lShards"
+    COMMAND: "spawner give {username} blaze {amount}"
+    GIVE-ITEM: false
+
+  GOLEM-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: SPAWNER
+    DISPLAY-NAME: "&#6BF18DIron Golem Spawner"
+    SLOT: 17
+    PRICE-PER-UNIT: 1500.0
+    LORE:
+      - "&eIron Golem"
+      - "&fBuy price: &d1500x &lShards"
+    COMMAND: "spawner give {username} iron_golem {amount}"
+    GIVE-ITEM: false
+
+
+# =========================================================
+# BACK BUTTON
+# =========================================================
+
+BACK-BUTTON:
+  MATERIAL: RED_STAINED_GLASS_PANE
+  DISPLAY-NAME: "&cʙᴀᴄᴋ"
+  LORE:
+    - "&fClick to return"

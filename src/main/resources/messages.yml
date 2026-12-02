@@ -1,0 +1,162 @@
+GENERAL:
+  NO-PERMISSION: "&cNo permission."
+  COMMAND-DISABLED: "&cThis command is disabled."
+  PLAYERS-ONLY: "&cPlayers only."
+
+TEAM:
+  NO-TEAM: "&cYou don't have a team. Type /team create (name) to create a team."
+  ALREADY-EXISTS: "&cYou cannot create a team with this name, it is already taken."
+  TEAM-CREATED: "&#6BF18DTeam created."
+  TEAM-DISBANDED: "&7Team disbanded."
+  ALREADY-IN-TEAM: "&cYou are already in a team."
+  NOT-LEADER: "&cYou are not the leader."
+  PLAYER-NO-INVITES: "&cThis player does not accept invitations."
+  PLAYER-IN-TEAM: "&c{player} is already in a team."
+  TEAM-FULL: "&cTeam has reached the maximum members."
+  INVITE-SENT: "&eYou have invited &#6BF18D{player} &eto join the team."
+  NO-PENDING-INVITES: "&cYou have no pending invites for &6{team}&c."
+  JOIN-SUCCESS: "&#6BF18DYou have joined to &e{team}&#6BF18D."
+  CANT-KICK-SELF: "&cYou cannot kick yourself!"
+  KICK-SUCCESS: "&#6BF18DSuccessfully kicked &7({player})."
+  KICKED-FROM-TEAM: "&#6BF18DYou have been kicked from the team."
+  PLAYER-NOT-IN-TEAM: "&c{player} is not a member of your team."
+  TEAM-CHAT-ENABLED: "&7You enabled team chat."
+  TEAM-CHAT-DISABLED: "&7You disabled team chat."
+  NO-TEAM-HOME: "&7Your team does not have a home."
+  TEAM-HOME-DELETED: "&7Team home deleted."
+  TEAM-HOME-SET: "&7Team home set"
+  TEAM-NOT-EXIST: "&cUser/team does not exist."
+  RESTRICTED-NAME: "&cThis team name is not allowed."
+  # Added in 3.7
+  INVITED-TO-JOIN: "&7You have been invited to join the &#6BF18D{team}&7 team!"
+  CLICK-TO-JOIN: "&#37BFF9[Click to join]"
+  HOVER-JOIN: "&eClick to join the {team} team."
+  OR-TYPE-COMMAND: "&7or type &f{command}&7 to join."
+  JOINED-BROADCAST: "&#6BF18D{player} &ehas joined the team."
+
+TPAUTO:
+  ENABLED: "&7You turned on tpauto."
+  DISABLED: "&7You turned off tpauto."
+
+PHANTOM:
+  ENABLED: "&7You disabled phantoms spawning close to you"
+  DISABLED: "&7You enabled phantoms spawning close to you"
+
+CLEAR-LAG:
+  COUNTDOWN:
+  SUCCESS:
+
+TELEPORT:
+  SUCCESS: "&7You have been teleported successfully"
+  COUNTDOWN: "&7Teleporting in &#37BFF9{seconds}&7 seconds"
+  CANCELED: "&cTeleport canceled because you moved."
+
+SELL-MULTIPLIER:
+  LEVEL-UP:
+    - ""
+    - "&#6BF18Dѕᴇʟʟ ᴍᴜʟᴛɪᴘʟɪᴇʀ"
+    - "&7Your sell multiplier for &#6BF18D{category} &7has leveled up!"
+    - "&7New Level: &#6BF18D{level} &8| &7New Multiplier: &#6BF18D{multiplier}x"
+    - ""
+
+TPA:
+  INVITE-SENT: "&eʏᴏᴜ ʜᴀᴠᴇ ɪɴᴠɪᴛᴇᴅ &#6BF18D{player} &eᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ."
+  INVITE-HERE-SENT: "&eʏᴏᴜ ʜᴀᴠᴇ ɪɴᴠɪᴛᴇᴅ &#6BF18D{player} &eᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ʏᴏᴜ."
+  ALREADY-SENT: "&cYou have already sent the request to &6{player}."
+  REQUEST-RECEIVED: "&e[&d&lᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ&e] &eʏᴏᴜ ʜᴀᴠᴇ ᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &#6BF18D&l{player}&e. &#6BF18D&l(ᴄʟɪᴄᴋ ᴛᴏ ᴀᴄᴄᴇᴘᴛ)"
+  REQUEST-HERE-RECEIVED: "&e[&d&lᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛ&e] &eʏᴏᴜ ʜᴀᴠᴇ ᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &#6BF18D&l{player}&e ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ᴛʜᴇᴍ. &#6BF18D&l(ᴄʟɪᴄᴋ ᴛᴏ ᴀᴄᴄᴇᴘᴛ)"
+  NO-REQUEST: "&cʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &#6BF18D{player}."
+  NO-SENT-REQUESTS: "&cThis teleport request doest not exist."
+  CANCELLED-REQUESTS: "&7You canceled your tpa requests."
+  NO-REQUEST-HERE: "&cʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &#6BF18D{player}."
+  ACCEPTED: "&#6BF18Dʏᴏᴜ ʜᴀᴠᴇ ᴀᴄᴄᴇᴘᴛᴇᴅ ᴛʜᴇ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &#6BF18D{player}."
+  ACCEPTED-HERE: "&#6BF18Dʏᴏᴜ ʜᴀᴠᴇ ᴀᴄᴄᴇᴘᴛᴇᴅ ᴛʜᴇ ᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &#6BF18D{player}."
+  YOUR-REQUEST-ACCEPTED: "&#6BF18D{player} ʜᴀѕ ᴀᴄᴄᴇᴘᴛᴇᴅ ʏᴏᴜʀ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ."
+  YOUR-REQUEST-HERE-ACCEPTED: "&#6BF18D{player} ʜᴀѕ ᴀᴄᴄᴇᴘᴛᴇᴅ ʏᴏᴜʀ ᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛ."
+  # Added in 3.7
+  CANNOT-INVITE-YOURSELF: "&cYou cannot invite yourself!"
+  NOT-ACCEPTING-REQUESTS: "&cThis player is not accepting requests."
+
+HOME:
+  SET: "&7Home set"
+  DELETED: "&7Home deleted"
+  RENAME-PROMPT: "&7Type the new home name in chat"
+  RENAME-SUCCESS: "&7You rename your home to &#37BFF9{name}"
+  NO-PERMISSION: "&cYou do not have permission to access this home slot."
+
+WORTH:
+  DEFAULT: "&#37BFF9%item% &7is worth &#6BF18D%amount%$"
+  HAND-ITEM: "&#37BFF9%amount% %item% &7is worth &#6BF18D%total%$"
+  NO-SELLABLE: "&cThis item is not sellable."
+
+BOUNTY:
+  NEW: "&#6BF18DA new bounty of ${price} has been placed on {player}!"
+  INCREASED: "&#6BF18DThe bounty for {player} has been increased by ${price}!"
+  ALERT: "&#6BF18DYou have a new bounty from {who} for ${price}"
+  CLAIM-SUCCESS: "&7You received &#37BFF9${amount}&7 for killing &c{player}&7."
+  PLAYER-NOT-EXIST: "&cThat player does not exist."
+  PLAYER-HAS-BOUNTY: "&#37BFF9{player} &7has a bounty of &c${amount}"
+  NO-BOUNTY: "&cThe user does not have a bounty."
+  CANT-SELF-BOUNTY: "&cYou can't do this yourself."
+  MINIMUM-PRICE: "&cMinimum price is $1.00."
+
+BILLFORD:
+  REQUIRED_CONTENTS: "&cYou do not have all the required contents. &fNote: The items have to be fresh, never used before."
+  FULL-INVENTORY: "&cYour inventory is full! Please make space before confirming the trade."
+  TRADE-COMPLETED: "&#6BF18DTrade completed! You have received your reward."
+
+BALANCE:
+  YOUR-BALANCE: "&7You have #6BF18D${amount}&7"
+  OTHER-BALANCE: "&#37BFF9{player} &7has #6BF18D${amount}&7"
+  YOUR-SHARDS: "&7Your shards: &#A303F9{amount}"
+  OTHER-SHARDS: "&7{player}'s shards: &#A303F9{amount}"
+  PAY:
+    CANT-PAY-SELF: "&cYou cannot pay yourself."
+    INVALID-AMOUNT: "&cInvalid amount format. Use numbers with optional K, M, or B suffix (e.g. 100K, 1.5M, 2B)"
+    MUST-BE-POSITIVE: "&cThe amount must be positive."
+    NOT-ENOUGH-MONEY: "&cYou don't have enough money."
+    TRANSACTION-ERROR: "&cError occurred during transaction. Your money has been refunded."
+    SUCCESS-SENDER: "&7You paid &#37BFF9{player} #6BF18D${amount}&7"
+    SUCCESS-RECEIVER: "&#37BFF9{player}&7 paid you #6BF18D${amount}"
+    TARGET-DISABLED-PAYMENTS: "&cThe target player has the payments disabled."
+
+SHARD_PAY:
+  CANT-PAY-SELF: "&cYou cannot pay yourself."
+  INVALID-AMOUNT: "&cInvalid amount format. Use numbers with optional K, M, or B suffix (e.g. 100K, 1.5M, 2B)"
+  MUST-BE-POSITIVE: "&cThe amount must be positive."
+  NOT-ENOUGH-SHARDS: "&cYou don't have enough shards."
+  TARGET-PROFILE-NOT-FOUND: "&cTarget profile not found."
+  TARGET-DISABLED-PAYMENTS: "&cThe target player has the payments disabled."
+  SUCCESS-SENDER: "&7You paid &#37BFF9{player} &#A303F9{amount}&7 shards."
+  SUCCESS-RECEIVER: "&7You received &#A303F9{amount}&7 shards from &#37BFF9{player}&7."
+
+FINDPLAYER:
+  AFK: "&7{player}'s in the &#A303F9ᴀꜰᴋ"
+  SPAWN: "&7{player}'s in the &#37BFF9ѕᴘᴀᴡɴ"
+  OVERWORLD: "&7{player}'s in the &#37BFF9ᴏᴠᴇʀᴡᴏʀʟᴅ"
+  NETHER: "&7{player}'s in the &#37BFF9ɴᴇᴛʜᴇʀ"
+  THE_END: "&7{player}'s in the &#37BFF9ᴇɴᴅ"
+  UNKNOWN: "&7{player}'s in the &#37BFF9???"
+
+SOCIAL:
+  DISCORD:
+    - ""
+    - "&fJoin our discord: &#6BF18Dhttps://discord.gg/TPNQQCAWQF"
+    - ""
+  TWITTER:
+    - ""
+    - "SOON"
+    - ""
+  STORE:
+    - ""
+    - "&fVisit our store: &#6BF18Dhttps://discord.gg/TPNQQCAWQF"
+    - ""
+
+SHOP:
+  DISABLED: "&cThis feature is disabled."
+  NOT-CONFIGURED: "&cShop not configured."
+  CATEGORY-UNAVAILABLE: "&cShop category unavailable."
+  NO-MONEY: "&cYou don't have enough money."
+  NO-SHARDS: "&cYou don't have enough shards."
+  BUY-SUCCESS-MONEY: "&7Bought {quantity} {item-name} for ${amount}"
+  BUY-SUCCESS-SHARDS: "&7Bought {item-name} for {amount} shards"

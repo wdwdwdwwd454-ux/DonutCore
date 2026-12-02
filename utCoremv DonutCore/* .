@@ -1,0 +1,22 @@
+# DonutCore
+
+Paper plugin project built with Maven.
+
+## Requirements
+- Java 21
+- Maven 3.9+
+- Paper API matching the version in `pom.xml`
+
+## Build
+From the project root:
+
+```bash
+mvn clean package
+```
+
+The plugin JAR is generated in `target/`.
+
+## Project layout
+- `src/main/java/` — Java source code
+- `src/main/resources/` — plugin.yml and default configuration files
+- `pom.xml` — Maven build configuration

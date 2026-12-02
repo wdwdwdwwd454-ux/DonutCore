@@ -1,0 +1,1226 @@
+GLOBAL:
+  PAGE-MENU:
+    MATERIAL: "ARROW"
+    NEXT-BUTTON: "&fɴᴇxᴛ"
+    BACK-BUTTON: "&fʙᴀᴄᴋ"
+    FIRST-PAGE-BUTTON: "&fꜰɪʀѕᴛ ᴘᴀɢᴇ"
+    LAST-PAGE-BUTTON: "&fʟᴀѕᴛ ᴘᴀɢᴇ"
+    NEXT-LORE:
+      - "&fClick to go to the next page"
+    BACK-LORE:
+      - "&fClick to go to the previous page"
+    FIRST-PAGE-LORE:
+      - "&fJump to the first page"
+    LAST-PAGE-LORE:
+      - "&fJump to the last page"
+
+TEAM-MENUS:
+  TEAM:
+    TITLE: "&8ᴛᴇᴀᴍ"
+    SIZE: 54
+    MAX-ITEMS-PER-PAGE: 45
+    PLAYER-BUTTON:
+      ONLINE-SYMBOL: "&#6BF18D■"
+      OFFLINE-SYMBOL: "&4■"
+      LORE: "&fClick to edit"
+    SEARCH-BUTTON:
+      TITLE: "&#6BF18Dѕᴇᴀʀᴄʜ"
+      MATERIAL: OAK_SIGN
+      SLOT: 45
+      LORE:
+        - "&fSearch for team members"
+        - "&7Click to search by name"
+    SORT-BUTTON:
+      TITLE: "&#6BF18DSort"
+      MATERIAL: HOPPER
+      SLOT: 46
+      SELECTED-PREFIX: "&#6BF18D"
+      UNSELECTED-PREFIX: "&f"
+      SYMBOL: "▪"
+    REFRESH-BUTTON:
+      TITLE: "&#6BF18Dᴛᴇᴀᴍ {team_name}"
+      MATERIAL: IRON_HELMET
+      SLOT: 49
+      LORE:
+        - "&fClick to refresh"
+        - "&7Add up to {max_members} members"
+    HOME-BUTTON:
+      TITLE: "&#6BF18Dᴛᴇᴀᴍ ʜᴏᴍᴇ"
+      MATERIAL: WHITE_BANNER
+      SLOT: 52
+      HOME-LORE: "&fClick to teleport to your team's home"
+      NO-HOME-LORE: "&fSet the team home with /home"
+    PVP-BUTTON:
+      TITLE: "&#6BF18Dᴘᴠᴘ"
+      MATERIAL: IRON_SWORD
+      SLOT: 53
+      ON-STATE: "&#6BF18D&lON"
+      OFF-STATE: "&c&lOFF"
+      LORE: "&fCurrently: {state}"
+    MESSAGES:
+      NOT-IN-TEAM: "&cYou are not part of the team."
+      NO-PERMISSION: "&cYou don't have permissions to do this."
+      CANT-EDIT-SELF: "&cYou can't do this yourself!"
+  TEAM-EDIT-MEMBER:
+    TITLE: "&8ᴇᴅɪᴛ {player}"
+    SIZE: 27
+    PLACEHOLDER: true  # To fill inventory
+    PLACEHOLDER-MATERIAL: "BLACK_STAINED_GLASS_PANE"
+    EDIT-HOME-BUTTON:
+      TITLE: "&#6BF18Dᴇᴅɪᴛ ʜᴏᴍᴇ"
+      MATERIAL: "WHITE_BANNER"
+      SLOT: 10
+      ON-STATE: "&#6BF18D&lON"
+      OFF-STATE: "&c&lOFF"
+      LORE:
+        - "&fLet {player} set and remove the team home"
+        - "&fCurrently: {state}"
+    KICK-BUTTON:
+      TITLE: "&#6BF18Dᴋɪᴄᴋ"
+      MATERIAL: "OAK_DOOR"
+      SLOT: 11
+      LORE:
+        - "&fClick to kick {player}"
+    MANAGE-TEAMMATES-BUTTON:
+      TITLE: "&#6BF18Dᴍᴀɴᴀɢᴇ ᴛᴇᴀᴍᴍᴀᴛᴇѕ"
+      MATERIAL: "IRON_HELMET"
+      SLOT: 12
+      ON-STATE: "&#6BF18D&lON"
+      OFF-STATE: "&c&lOFF"
+      LORE:
+        - "&fLet {player} invite and kick teammates"
+        - "&fCurrently: {state}"
+    PVP-BUTTON:
+      TITLE: "&#6BF18Dᴘᴠᴘ"
+      MATERIAL: "IRON_SWORD"
+      SLOT: 13
+      ON-STATE: "&#6BF18D&lON"
+      OFF-STATE: "&c&lOFF"
+      LORE:
+        - "&fLet {player} turn on and off team pvp"
+        - "&fCurrently: {state}"
+    VISIT-HOME-BUTTON:
+      TITLE: "&#6BF18Dᴠɪѕɪᴛ ᴛᴇᴀᴍ ʜᴏᴍᴇ"
+      MATERIAL: "ENDER_PEARL"
+      SLOT: 14
+      ON-STATE: "&#6BF18D&lON"
+      OFF-STATE: "&c&lOFF"
+      LORE:
+        - "&fLet {player} go to team home"
+        - "&fCurrently: {state}"
+    TEAM-CHAT-BUTTON:
+      TITLE: "&#6BF18Dᴛᴇᴀᴍ ᴄʜᴀᴛ"
+      MATERIAL: "FEATHER"
+      SLOT: 15
+      ON-STATE: "&#6BF18D&lON"
+      OFF-STATE: "&c&lOFF"
+      LORE:
+        - "&fLet {player} speak in chat"
+        - "&fCurrently: {state}"
+    BACK-BUTTON:
+      TITLE: "&7ʙᴀᴄᴋ"
+      MATERIAL: "RED_STAINED_GLASS_PANE"
+      SLOT: 18
+      LORE:
+        - "&fClick to return"
+  TEAM-KICK-MEMBER:
+    PLACEHOLDER: false # To fill inventory
+    TITLE: "&8ᴄᴏɴꜰɪʀᴍ ᴋɪᴄᴋɪɴɢ {player}"
+    SIZE: 27
+    CANCEL-BUTTON:
+      TITLE: "&#FC0000ᴄᴀɴᴄᴇʟ"
+      MATERIAL: RED_STAINED_GLASS_PANE
+      SLOT: 11
+      LORE:
+        - "&fClick to cancel"
+    CONFIRM-BUTTON:
+      TITLE: "&#6BF18Dᴄᴏɴꜰɪʀᴍ"
+      MATERIAL: LIME_STAINED_GLASS_PANE
+      SLOT: 15
+      LORE:
+        - "&fClick to kick {player}"
+  TEAM-DISBAND:
+    PLACEHOLDER: false # To fill inventory
+    TITLE: "&8ᴄᴏɴꜰɪʀᴍ ᴅɪѕʙᴀɴᴅɪɴɢ ᴛᴇᴀᴍ"
+    SIZE: 27
+    CANCEL-BUTTON:
+      TITLE: "&#FC0000ᴄᴀɴᴄᴇʟ"
+      MATERIAL: RED_STAINED_GLASS_PANE
+      SLOT: 11
+      LORE:
+        - "&fClick to cancel"
+    CONFIRM-BUTTON:
+      TITLE: "&#6BF18Dᴄᴏɴꜰɪʀᴍ"
+      MATERIAL: LIME_STAINED_GLASS_PANE
+      SLOT: 15
+      LORE:
+        - "&fClick to confirm"
+
+HOME-MENU:
+  TITLE: "&8ʜᴏᴍᴇѕ"
+  SIZE: 36
+  TELEPORT-USED-MATERIAL: "LIGHT_BLUE_BED"
+  TELEPORT-NO-USED-MATERIAL: "LIGHT_GRAY_BED"
+  TELEPORT-NO-PERMISSION-MATERIAL: "RED_BED"
+  CREATE-USED-MATERIAL: "BLUE_DYE"
+  CREATE-NO-USED-MATERIAL: "GRAY_DYE"
+  CREATE-NO-PERMISSION-MATERIAL: "RED_DYE"
+  TEAM_HOME:
+    TELEPORT:
+      SLOT: 10
+      MATERIALS:
+        NO_TEAM: "RED_BANNER"
+        NO_HOME: "WHITE_BANNER"
+        HAS_HOME: "WHITE_BANNER"
+      DISPLAY_NAME:
+        NO_TEAM: "&cᴛᴇᴀᴍ ʜᴏᴍᴇ"
+        NO_HOME: "&cᴛᴇᴀᴍ ʜᴏᴍᴇ"
+        HAS_HOME: "&#37BFF9ᴛᴇᴀᴍ ʜᴏᴍᴇ"
+      LORE:
+        NO_TEAM: "&fYou don't have a team."
+        NO_HOME: "&fClick to create a team home."
+        HAS_HOME: "&fClick to teleport to your team's home."
+    SAVE:
+      SLOT: 19
+      MATERIALS:
+        NO_TEAM: "RED_DYE"
+        NO_HOME: "GRAY_DYE"
+        HAS_HOME: "BLUE_DYE"
+      DISPLAY_NAME:
+        NO_TEAM: "&cᴛᴇᴀᴍ ʜᴏᴍᴇ"
+        NO_HOME: "&cᴛᴇᴀᴍ ʜᴏᴍᴇ"
+        HAS_HOME: "&#37BFF9ᴛᴇᴀᴍ ʜᴏᴍᴇ"
+      LORE:
+        NO_TEAM: "&fYou don't have a team."
+        NO_HOME: "&fClick to create a team home."
+        HAS_HOME: "&fClick to teleport to your team's home."
+  TELEPORT:
+    HOME-1:
+      SLOT: 12
+      DISPLAY-NAME:
+        NO-USED: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+        USED: "&#37BFF9ʜᴏᴍᴇ 1"
+        NO-PERMISSION: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+      LORE:
+        NO-USED: "&f- Click to create a home"
+        USED: "&fClick to teleport to your home"
+        NO-PERMISSION: "&fYou need a higher rank for this home"
+    HOME-2:
+      SLOT: 13
+      DISPLAY-NAME:
+        NO-USED: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+        USED: "&#37BFF9ʜᴏᴍᴇ 2"
+        NO-PERMISSION: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+      LORE:
+        NO-USED: "&f- Click to create a home"
+        USED: "&fClick to teleport to your home"
+        NO-PERMISSION: "&fYou need a higher rank for this home"
+    HOME-3:
+      SLOT: 14
+      DISPLAY-NAME:
+        NO-USED: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+        USED: "&#37BFF9ʜᴏᴍᴇ 3"
+        NO-PERMISSION: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+      LORE:
+        NO-USED: "&f- Click to create a home"
+        USED: "&fClick to teleport to your home"
+        NO-PERMISSION: "&fYou need a higher rank for this home"
+    HOME-4:
+      SLOT: 15
+      DISPLAY-NAME:
+        NO-USED: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+        USED: "&#37BFF9ʜᴏᴍᴇ 4"
+        NO-PERMISSION: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+      LORE:
+        NO-USED: "&f- Click to create a home"
+        USED: "&fClick to teleport to your home"
+        NO-PERMISSION: "&fYou need a higher rank for this home"
+    HOME-5:
+      SLOT: 16
+      DISPLAY-NAME:
+        NO-USED: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+        USED: "&#37BFF9ʜᴏᴍᴇ 5"
+        NO-PERMISSION: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+      LORE:
+        NO-USED: "&f- Click to create a home"
+        USED: "&fClick to teleport to your home"
+        NO-PERMISSION: "&fYou need a higher rank for this home"
+  CREATE:
+    HOME-1:
+      SLOT: 21
+      DISPLAY-NAME:
+        NO-USED: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+        USED: "&#37BFF9ʜᴏᴍᴇ 1"
+        NO-PERMISSION: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+      LORE:
+        NO-USED: "&f- Click to create a home"
+        USED: "&fClick to delete this home"
+        NO-PERMISSION: "&fYou need a higher rank for this home"
+    HOME-2:
+      SLOT: 22
+      DISPLAY-NAME:
+        NO-USED: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+        USED: "&#37BFF9ʜᴏᴍᴇ 2"
+        NO-PERMISSION: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+      LORE:
+        NO-USED: "&f- Click to create a home"
+        USED: "&fClick to delete this home"
+        NO-PERMISSION: "&fYou need a higher rank for this home"
+    HOME-3:
+      SLOT: 23
+      DISPLAY-NAME:
+        NO-USED: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+        USED: "&#37BFF9ʜᴏᴍᴇ 3"
+        NO-PERMISSION: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+      LORE:
+        NO-USED: "&f- Click to create a home"
+        USED: "&fClick to delete this home"
+        NO-PERMISSION: "&fYou need a higher rank for this home"
+    HOME-4:
+      SLOT: 24
+      DISPLAY-NAME:
+        NO-USED: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+        USED: "&#37BFF9ʜᴏᴍᴇ 4"
+        NO-PERMISSION: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+      LORE:
+        NO-USED: "&f- Click to create a home"
+        USED: "&fClick to delete this home"
+        NO-PERMISSION: "&fYou need a higher rank for this home"
+    HOME-5:
+      SLOT: 25
+      DISPLAY-NAME:
+        NO-USED: "&7ɴᴏ ʜᴏᴍᴇ ѕᴇᴛ"
+        USED: "&#37BFF9ʜᴏᴍᴇ 5"
+        NO-PERMISSION: "&cɴᴏ ᴘᴇʀᴍɪѕѕɪᴏɴ"
+      LORE:
+        NO-USED: "&f- Click to create a home"
+        USED: "&fClick to delete this home"
+        NO-PERMISSION: "&fYou need a higher rank for this home"
+
+CONFIRM-MENU:
+  TITLE: "&8ᴄᴏɴꜰɪʀᴍ ᴅᴇʟᴇᴛᴇ"
+  SIZE: 27
+  CONFIRM-BUTTON:
+    DISPLAY-NAME: "&#6BF18Dᴄᴏɴꜰɪʀᴍ"
+    MATERIAL: "LIME_STAINED_GLASS_PANE"
+    LORE:
+      - "&fClick to delete"
+  CANCEL-BUTTON:
+    DISPLAY-NAME: "&4ᴄᴀɴᴄᴇʟ"
+    MATERIAL: "RED_STAINED_GLASS_PANE"
+    LORE:
+      - "&fClick to cancel"
+      -
+
+MEDIA-MENU:
+  TITLE: "&8ᴍᴇᴅɪᴀ ʀᴀɴᴋ"
+  SIZE: 27
+  MEDIA-BUTTON:
+    DISPLAY-NAME: "&dᴍᴇᴅɪᴀ ʀᴀɴᴋ"
+    MATERIAL: "PINK_DYE"
+    SLOT: 13
+    LORE:
+      - "&dRequirements: (only one needed)"
+      - "&d- &f15 average viewers on Stream"
+      - "&d- &f450 views on a YouTube Video"
+      - "&d- &f2k views on a TikTok"
+      - "&d- &f5k views on YouTube Short"
+      - ""
+      - "&dReminders:"
+      - "&8- &7Must have the IP on screen"
+      - "&8- &7Must be from the new season"
+      - "&8- &7Create ticket in discord for the rank"
+      - "&8- &7It lasts 90 days and has all top ranks perks"
+      - ""
+
+STATS-MENU:
+  TITLE: "&8{username} ѕᴛᴀᴛѕ"
+  SIZE: 36
+  BUTTONS:
+    MONEY:
+      DISPLAY-NAME: "&#6BF18Dᴍᴏɴᴇʏ"
+      MATERIAL: "EMERALD"
+      SLOT: 10
+      LORE:
+        - "&7{value}"
+    SHARDS:
+      DISPLAY-NAME: "&#6BF18Dѕʜᴀʀᴅѕ"
+      MATERIAL: "AMETHYST_SHARD"
+      SLOT: 11
+      LORE:
+        - "&7{value}"
+    KILLS:
+      DISPLAY-NAME: "&#6BF18Dᴋɪʟʟѕ"
+      MATERIAL: "DIAMOND_SWORD"
+      SLOT: 12
+      LORE:
+        - "&7{value}"
+    DEATHS:
+      DISPLAY-NAME: "&#6BF18Dᴅᴇᴀᴛʜѕ"
+      MATERIAL: "SKELETON_SKULL"
+      SLOT: 13
+      LORE:
+        - "&7{value}"
+    PLAYTIME:
+      DISPLAY-NAME: "&#6BF18Dᴘʟᴀʏᴛɪᴍᴇ"
+      MATERIAL: "CLOCK"
+      SLOT: 14
+      LORE:
+        - "&7{value}"
+    BLOCKS_PLACED:
+      DISPLAY-NAME: "&#6BF18Dʙʟᴏᴄᴋѕ ᴘʟᴀᴄᴇᴅ"
+      MATERIAL: "STONE"
+      SLOT: 15
+      LORE:
+        - "&7{value}"
+    BLOCKS_BROKEN:
+      DISPLAY-NAME: "&#6BF18Dʙʟᴏᴄᴋѕ ʙʀᴏᴋᴇɴ"
+      MATERIAL: "COBBLESTONE"
+      SLOT: 16
+      LORE:
+        - "&7{value}"
+    MOBS_KILLED:
+      DISPLAY-NAME: "&#6BF18Dᴍᴏʙѕ ᴋɪʟʟᴇᴅ"
+      MATERIAL: "ZOMBIE_HEAD"
+      SLOT: 19
+      LORE:
+        - "&7{value}"
+    KILL_STREAK:
+      DISPLAY-NAME: "&#6BF18Dᴋɪʟʟ ѕᴛʀᴇᴀᴋ"
+      MATERIAL: "DIAMOND_AXE"
+      SLOT: 20
+      LORE:
+        - "&7{value}"
+    HIGHEST_KILL_STREAK:
+      DISPLAY-NAME: "&#6BF18Dʜɪɢʜᴇѕᴛ ᴋɪʟʟ ѕᴛʀᴇᴀᴋ"
+      MATERIAL: "NETHERITE_SWORD"
+      SLOT: 21
+      LORE:
+        - "&7{value}"
+    MONEY_SPENT:
+      DISPLAY-NAME: "&#6BF18Dᴍᴏɴᴇʏ ѕᴘᴇɴᴛ ᴏɴ ѕʜᴏᴘ"
+      MATERIAL: "GOLD_NUGGET"
+      SLOT: 22
+      LORE:
+        - "&7{value}"
+    MONEY_MADE:
+      DISPLAY-NAME: "&#6BF18Dᴍᴏɴᴇʏ ᴍᴀᴅᴇ ᴏɴ /ѕᴇʟʟ"
+      MATERIAL: "IRON_NUGGET"
+      SLOT: 23
+      LORE:
+        - "&7{value}"
+
+SETTINGS-MENU:
+  TITLE: "&8ѕᴇᴛᴛɪɴɢѕ"
+  SIZE: 54
+  BUTTONS:
+    PAY_ALERTS:
+      DISPLAY-NAME: "&#6BF18Dᴘᴀʏ ᴀʟᴇʀᴛѕ"
+      MATERIAL: "CHERRY_SIGN"
+      SLOT: 10
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    HOTBAR_MESSAGES:
+      DISPLAY-NAME: "&#6BF18Dʜᴏᴛʙᴀʀ ѕᴇʀᴠᴇʀ ᴍᴇѕѕᴀɢᴇѕ"
+      MATERIAL: "CRIMSON_SIGN"
+      SLOT: 11
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    CLEAR_ENTITIES_MESSAGES:
+      DISPLAY-NAME: "&#6BF18Dᴄʟᴇᴀʀ ᴇɴᴛɪᴛɪᴇѕ ᴍᴇѕѕᴀɢᴇѕ"
+      MATERIAL: "BAMBOO_SIGN"
+      SLOT: 12
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    BOUNTY_ALERTS:
+      DISPLAY-NAME: "&#6BF18Dʙᴏᴜɴᴛʏ ᴀʟᴇʀᴛѕ"
+      MATERIAL: "WARPED_SIGN"
+      SLOT: 13
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    CHAINMAIL_ON_RESPAWN:
+      DISPLAY-NAME: "&#6BF18Dᴄʜᴀɪɴᴍᴀɪʟ ᴏɴ ʀᴇѕᴘᴀᴡɴ"
+      MATERIAL: "CHAINMAIL_HELMET"
+      SLOT: 19
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    SCOREBOARD_VISIBILITY:
+      DISPLAY-NAME: "&#6BF18Dѕᴄᴏʀᴇʙᴏᴀʀᴅ ᴠɪѕɪʙɪʟɪᴛʏ"
+      MATERIAL: "LECTERN"
+      SLOT: 20
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    TPA_CONFIRM_MENUS:
+      DISPLAY-NAME: "&#6BF18Dᴛᴘᴀ ᴄᴏɴꜰɪʀᴍ ᴍᴇɴᴜѕ"
+      MATERIAL: "FEATHER"
+      SLOT: 21
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    LUNAR_TEAMMATES:
+      DISPLAY-NAME: "&#6BF18Dʟᴜɴᴀʀ ᴛᴇᴀᴍᴍᴀᴛᴇѕ"
+      MATERIAL: "BLUE_CANDLE"
+      SLOT: 22
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    TPA_REQUESTS:
+      DISPLAY-NAME: "&#6BF18Dᴛᴘᴀ ʀᴇǫᴜᴇѕᴛѕ"
+      MATERIAL: "ENDER_PEARL"
+      SLOT: 23
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    TPA_HERE_REQUESTS:
+      DISPLAY-NAME: "&#6BF18Dᴛᴘᴀ ʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛѕ"
+      MATERIAL: "ENDER_EYE"
+      SLOT: 24
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    TEAM_INVITES:
+      DISPLAY-NAME: "&#6BF18Dᴛᴇᴀᴍ ɪɴᴠɪᴛᴇѕ"
+      MATERIAL: "SHIELD"
+      SLOT: 25
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    PAYMENTS:
+      DISPLAY-NAME: "&#6BF18Dᴘᴀʏᴍᴇɴᴛѕ"
+      MATERIAL: "EMERALD"
+      SLOT: 28
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    TEAM_CHAT:
+      DISPLAY-NAME: "&#6BF18Dᴛᴇᴀᴍ ᴄʜᴀᴛ"
+      MATERIAL: "BELL"
+      SLOT: 29
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    DISABLE_MOB_SPAWN:
+      DISPLAY-NAME: "&#6BF18Dᴅɪѕᴀʙʟᴇ ᴍᴏʙ ѕᴘᴀᴡѕ"
+      MATERIAL: "ZOMBIE_HEAD"
+      SLOT: 30
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    DISABLE_PHANTOM_SPAWN:
+      DISPLAY-NAME: "&#6BF18Dᴅɪѕᴀʙʟᴇ ᴘʜᴀɴᴛᴏm ѕᴘᴀᴡɴ"
+      MATERIAL: "PHANTOM_MEMBRANE"
+      SLOT: 31
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    PAY_CONFIRM_MENUS:
+      DISPLAY-NAME: "&#6BF18Dᴘᴀʏ ᴄᴏɴꜰɪʀᴍ ᴍᴇɴᴜѕ"
+      MATERIAL: "PAPER"
+      SLOT: 32
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    TP_AUTO:
+      DISPLAY-NAME: "&#6BF18Dᴛᴘ ᴀᴜᴛᴏ"
+      MATERIAL: "GOAT_HORN"
+      SLOT: 33
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    FAST_CRYSTALS:
+      DISPLAY-NAME: "&#6BF18Dꜰᴀѕᴛ ᴄʀʏѕᴛᴀʟѕ"
+      MATERIAL: "END_CRYSTAL"
+      SLOT: 34
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    WORTH_DISPLAY:
+      DISPLAY-NAME: "&#6BF18Dᴡᴏʀᴛʜ ᴅɪѕᴘʟᴀʏ"
+      MATERIAL: "LIME_CANDLE"
+      SLOT: 37
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    TOTEM_PARTICLES:
+      DISPLAY-NAME: "&#6BF18Dᴛᴏᴛᴇᴍ ᴘᴀʀᴛɪᴄʟᴇѕ"
+      MATERIAL: "TOTEM_OF_UNDYING"
+      SLOT: 38
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    DESTROY_PEARL_ON_DEATH:
+      DISPLAY-NAME: "&#6BF18Dᴅᴇѕᴛʀᴏʏ ᴘᴇᴀʀʟ ᴏɴ ᴅᴇᴀᴛʜ"
+      MATERIAL: "ENDER_PEARL"
+      SLOT: 39
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+    SELL_SHULKERS:
+      DISPLAY-NAME: "&#6BF18Dɪɴᴄʟᴜᴅᴇ ѕʜᴜʟᴋᴇʀ ᴏɴ /ѕᴇʟʟ"
+      MATERIAL: "SHULKER_BOX"
+      SLOT: 40
+      LORE:
+        - "&fᴄᴜʀʀᴇɴᴛʟʏ: {status}"
+
+LEADERBOARDS-MENU:
+  TITLE: "&8ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅѕ"
+  SIZE: 36
+  TYPE-MENU:
+    TITLE: "&8{type}"
+    SIZE: 54
+    BUTTON:
+      MATERIAL: "PLAYER_HEAD"
+      DISPLAY-NAME: "&#6BF18D{player}"
+      LORE: "&f{type}: &7{value} &#6BF18D(#{position})"
+  TYPE-NAMES:
+    money: "ᴍᴏɴᴇʏ"
+    moneySpent: "ᴍᴏɴᴇʏ ꜱᴘᴇɴᴛ"
+    moneyMade: "ᴍᴏɴᴇʏ ᴍᴀᴅᴇ"
+    kills: "ᴋɪʟʟѕ"
+    deaths: "ᴅᴇᴀᴛʜѕ"
+    playtime: "ᴘʟᴀʏᴛɪᴍᴇ"
+    blocksPlaced: "ʙʟᴏᴄᴋѕ ᴘʟᴀᴄᴇᴅ"
+    blocksBroken: "ʙʟᴏᴄᴋѕ ʙʀᴏᴋᴇɴ"
+    mobsKilled: "ᴍᴏʙѕ ᴋɪʟʟᴇᴅ"
+    killStreak: "ᴋɪʟʟ ꜱᴛʀᴇᴀᴋ"
+    highestKillStreak: "ʜɪɢʜᴇꜱᴛ ᴋɪʟʟ ꜱᴛʀᴇᴀᴋ"
+    shards: "ꜱʜᴀʀᴅѕ"
+  BUTTONS:
+    MONEY:
+      TYPE: "money"
+      DISPLAY-NAME: "&#6BF18Dᴍᴏɴᴇʏ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+      MATERIAL: "EMERALD"
+      SLOT: 10
+      LORE:
+        - "&fClick to view ᴍᴏɴᴇʏ leaderboard"
+    SHARDS:
+      TYPE: "shards"
+      DISPLAY-NAME: "&#6BF18Dѕʜᴀʀᴅѕ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+      MATERIAL: "AMETHYST_SHARD"
+      SLOT: 11
+      LORE:
+        - "&fClick to view ѕʜᴀʀᴅѕ leaderboard"
+    KILLS:
+      TYPE: "kills"
+      DISPLAY-NAME: "&#6BF18Dᴋɪʟʟѕ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+      MATERIAL: "DIAMOND_SWORD"
+      SLOT: 12
+      LORE:
+        - "&fClick to view ᴋɪʟʟѕ leaderboard"
+    DEATHS:
+      TYPE: "deaths"
+      DISPLAY-NAME: "&#6BF18Dᴅᴇᴀᴛʜѕ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+      MATERIAL: "SKELETON_SKULL"
+      SLOT: 13
+      LORE:
+        - "&fClick to view ᴅᴇᴀᴛʜѕ leaderboard"
+    PLAYTIME:
+      TYPE: "playtime"
+      DISPLAY-NAME: "&#6BF18Dᴘʟᴀʏᴛɪᴍᴇ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+      MATERIAL: "CLOCK"
+      SLOT: 14
+      LORE:
+        - "&fClick to view ᴘʟᴀʏᴛɪᴍᴇ leaderboard"
+    BLOCKS_PLACED:
+      TYPE: "blocksPlaced"
+      DISPLAY-NAME: "&#6BF18Dʙʟᴏᴄᴋѕ ᴘʟᴀᴄᴇᴅ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+      MATERIAL: "STONE"
+      SLOT: 15
+      LORE:
+        - "&fClick to view ʙʟᴏᴄᴋѕ ᴘʟᴀᴄᴇᴅ leaderboard"
+    BLOCKS_BROKEN:
+      TYPE: "blocksBroken"
+      DISPLAY-NAME: "&#6BF18Dʙʟᴏᴄᴋѕ ʙʀᴏᴋᴇɴ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+      MATERIAL: "COBBLESTONE"
+      SLOT: 16
+      LORE:
+        - "&fClick to view ʙʟᴏᴄᴋѕ ʙʀᴏᴋᴇɴ leaderboard"
+    MOBS_KILLED:
+      TYPE: "mobsKilled"
+      DISPLAY-NAME: "&#6BF18Dᴍᴏʙѕ ᴋɪʟʟᴇᴅ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+      MATERIAL: "ZOMBIE_HEAD"
+      SLOT: 19
+      LORE:
+        - "&fClick to view ᴍᴏʙѕ ᴋɪʟʟᴇᴅ leaderboard"
+    KILL_STREAK:
+      TYPE: "killStreak"
+      DISPLAY-NAME: "&#6BF18Dᴋɪʟʟ ѕᴛʀᴇᴀᴋ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+      MATERIAL: "DIAMOND_AXE"
+      SLOT: 20
+      LORE:
+        - "&fClick to view ᴋɪʟʟ ѕᴛʀᴇᴀᴋ leaderboard"
+    HIGHEST_KILL_STREAK:
+      TYPE: "highestKillStreak"
+      DISPLAY-NAME: "&#6BF18Dʜɪɢʜᴇѕᴛ ᴋɪʟʟ ѕᴛʀᴇᴀᴋ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+      MATERIAL: "NETHERITE_SWORD"
+      SLOT: 21
+      LORE:
+        - "&fClick to view ʜɪɢʜᴇѕᴛ ᴋɪʟʟ ѕᴛʀᴇᴀᴋ leaderboard"
+    MONEY_SPENT:
+      TYPE: "moneySpent"
+      DISPLAY-NAME: "&#6BF18Dᴍᴏɴᴇʏ ѕᴘᴇɴᴛ ᴏɴ ѕʜᴏᴘ"
+      MATERIAL: "GOLD_NUGGET"
+      SLOT: 22
+      LORE:
+        - "&fClick to view ᴍᴏɴᴇʏ ѕᴘᴇɴᴛ ᴏɴ ѕʜᴏᴘ leaderboard"
+    MONEY_MADE:
+      TYPE: "moneyMade"
+      DISPLAY-NAME: "&#6BF18Dᴍᴏɴᴇʏ ᴍᴀᴅᴇ ᴏɴ /ѕᴇʟʟ"
+      MATERIAL: "IRON_NUGGET"
+      SLOT: 23
+      LORE:
+        - "&fClick to view ᴍᴏɴᴇʏ ᴍᴀᴅᴇ ᴏɴ /ѕᴇʟʟ leaderboard"
+
+# Progress Menu
+PROGRESS-MENU:
+  PROGRESS-BAR: "■"
+  LEVEL: [25000, 150000, 500000, 1000000, 5000000, 25000000, 250000000, 550000000, 850000000,
+          1000000000, 2000000000, 4000000000, 8000000000, 10000000000, 20000000000, 40000000000,
+          80000000000, 160000000000, 320000000000, 640000000000]
+  TITLE:
+    CROPS: "&8ᴄʀᴏᴘѕ ᴘʀᴏɢʀᴇѕѕ"
+    ORES: "&8ᴏʀᴇ ᴘʀᴏɢʀᴇѕѕ"
+    MOBS: "&8ᴍᴏʙ ᴅʀᴏᴘѕ ᴘʀᴏɢʀᴇѕѕ"
+    NATURAL: "&8ɴᴀᴛᴜʀᴀʟ ɪᴛᴇᴍѕ ᴘʀᴏɢʀᴇѕѕ"
+    ARMOR_AND_TOOLS: "&8ᴀʀᴍᴏʀ ᴀɴᴅ ᴛᴏᴏʟѕ ᴘʀᴏɢʀᴇѕѕ"
+    FISH: "&8ꜰɪѕʜ ᴘʀᴏɢʀᴇѕѕ"
+    BOOK: "&8ᴇɴᴄʜᴀɴᴛᴇᴅ ʙᴏᴏᴋ ᴘʀᴏɢʀᴇѕѕ"
+    POTIONS: "&8ᴘᴏᴛɪᴏɴѕ ᴘʀᴏɢʀᴇѕѕ"
+    BLOCKS: "&8ʙʟᴏᴄᴋѕ ᴘʀᴏɢʀᴇѕѕ"
+  TYPE-BUTTON:
+    TITLE:
+      CROPS: "&#6BF18Dᴄʀᴏᴘѕ"
+      ORES: "&#6BF18Dᴏʀᴇ"
+      MOBS: "&#6BF18Dᴍᴏʙ"
+      NATURAL: "&#6BF18Dɴᴀᴛᴜʀᴀʟ ɪᴛᴇᴍѕ"
+      ARMOR_AND_TOOLS: "&#6BF18Dᴀʀᴍᴏʀ ᴀɴᴅ ᴛᴏᴏʟѕ"
+      FISH: "&#6BF18Dꜰɪѕʜ"
+      BOOK: "&#6BF18Dᴇɴᴄʜᴀɴᴛᴇᴅ ʙᴏᴏᴋ"
+      POTIONS: "&#6BF18Dᴘᴏᴛɪᴏɴѕ"
+      BLOCKS: "&#6BF18Dʙʟᴏᴄᴋѕ"
+    LORE:
+      CROPS:
+        - "&7Sell crops and farming materials to"
+        - "&7upgrade your sell multiplier!"
+      ORES:
+        - "&7Sell ores and mining materials to"
+        - "&7upgrade your sell multiplier!"
+      MOBS:
+        - "&7Sell mob drops and combat materials to"
+        - "&7upgrade your sell multiplier!"
+      NATURAL:
+        - "&7Sell natural materials and trees to"
+        - "&7upgrade your sell multiplier!"
+      ARMOR_AND_TOOLS:
+        - "&7Sell armor and tools to"
+        - "&7upgrade your sell multiplier!"
+      FISH:
+        - "&7Sell fish and other fishing loot to"
+        - "&7upgrade your sell multiplier!"
+      BOOK:
+        - "&7Sell books and enchanted books to"
+        - "&7upgrade your sell multiplier!"
+      POTIONS:
+        - "&7Sell potions and brewing materials to"
+        - "&7upgrade your sell multiplier!"
+      BLOCKS:
+        - "&7Sell blocks and placeable items to"
+        - "&7upgrade your sell multiplier!"
+    MATERIAL:
+      CROPS: "WHEAT"
+      ORES: "DIAMOND"
+      MOBS: "BONE"
+      NATURAL: "OAK_LEAVES"
+      ARMOR_AND_TOOLS: "NETHERITE_HELMET"
+      FISH: "TROPICAL_FISH"
+      BOOK: "BOOK"
+      POTIONS: "BREWING_STAND"
+      BLOCKS: "BRICK"
+  WORKING-BUTTON:
+    TITLE: "&eᴡᴏʀᴋɪɴɢ"
+    MATERIAL: "YELLOW_STAINED_GLASS_PANE"
+    LORE:
+      - "{porcentage_level} &f{next_multiplier} {porcentage}%"
+      - "&7{current_earned}/{next_goal}"
+  COMPLETED-BUTTON:
+    TITLE: "#6BF18Dᴄᴏᴍᴘʟᴇᴛᴇᴅ"
+    MATERIAL: "LIME_STAINED_GLASS_PANE"
+    LORE:
+      - "{porcentage_level} &f{next_multiplier} {porcentage}%"
+      - "&7{current_earned}/{next_goal}"
+
+SELL-MENU:
+  TITLE: "&8ᴘʟᴀᴄᴇ ɪᴛᴇᴍѕ ɪɴ ʜᴇʀᴇ ᴛᴏ ѕᴇʟʟ"
+  SIZE: 36
+  MULTIPLIER-TITLE: "&8ѕᴇʟʟ ᴍᴜʟᴛɪᴘʟɪᴇʀѕ"
+  CROPS-BUTTON:
+    MATERIAL: "WHEAT"
+    TITLE: "&#6BF18Dᴄʀᴏᴘѕ"
+    LORE:
+      - "&7Sell crops and farming materials to"
+      - "&7upgrade your sell multiplier!"
+      - ""
+      - "&7Progress to &f{next_multiplier}"
+      - "{porcentage_level} &#6BF18D{porcentage}%"
+  ORES-BUTTON:
+    MATERIAL: "DIAMOND"
+    TITLE: "&#6BF18Dᴏʀᴇѕ"
+    LORE:
+      - "&7Sell ores and mining materials to"
+      - "&7upgrade your sell multiplier!"
+      - ""
+      - "&7Progress to &f{next_multiplier}"
+      - "{porcentage_level} &#6BF18D{porcentage}%"
+  MOBS-BUTTON:
+    MATERIAL: "BONE"
+    TITLE: "&#6BF18Dᴍᴏʙѕ"
+    LORE:
+      - "&7Sell mob drops and combat materials to"
+      - "&7upgrade your sell multiplier!"
+      - ""
+      - "&7Progress to &f{next_multiplier}"
+      - "{porcentage_level} &#6BF18D{porcentage}%"
+  NATURAL-BUTTON:
+    MATERIAL: "OAK_LEAVES"
+    TITLE: "&#6BF18Dɴᴀᴛᴜʀᴀʟ ɪᴛᴇᴍѕ"
+    LORE:
+      - "&7Sell natural materials and trees to"
+      - "&7upgrade your sell multiplier!"
+      - ""
+      - "&7Progress to &f{next_multiplier}"
+      - "{porcentage_level} &#6BF18D{porcentage}%"
+  ARMOR-AND-TOOLS-BUTTON:
+    MATERIAL: "NETHERITE_HELMET"
+    TITLE: "&#6BF18Dᴀʀᴍᴏʀ ᴀɴᴅ ᴛᴏᴏʟѕ"
+    LORE:
+      - "&7Sell armor and tools to"
+      - "&7upgrade your sell multiplier!"
+      - ""
+      - "&7Progress to &f{next_multiplier}"
+      - "{porcentage_level} &#6BF18D{porcentage}%"
+  FISH-BUTTON:
+    MATERIAL: "TROPICAL_FISH"
+    TITLE: "&#6BF18Dꜰɪѕʜ"
+    LORE:
+      - "&7Sell fish and other fishing loot to"
+      - "&7upgrade your sell multiplier!"
+      - ""
+      - "&7Progress to &f{next_multiplier}"
+      - "{porcentage_level} &#6BF18D{porcentage}%"
+  BOOK-BUTTON:
+    MATERIAL: "BOOK"
+    TITLE: "&#6BF18Dᴇɴᴄʜᴀɴᴛᴇᴅ ʙᴏᴏᴋ"
+    LORE:
+      - "&7Sell books and enchanted books to"
+      - "&7upgrade your sell multiplier!"
+      - ""
+      - "&7Progress to &f{next_multiplier}"
+      - "{porcentage_level} &#6BF18D{porcentage}%"
+  POTIONS-BUTTON:
+    MATERIAL: "BREWING_STAND"
+    TITLE: "&#6BF18Dᴘᴏᴛɪᴏɴѕ"
+    LORE:
+      - "&7Sell potions and brewing materials to"
+      - "&7upgrade your sell multiplier!"
+      - ""
+      - "&7Progress to &f{next_multiplier}"
+      - "{porcentage_level} &#6BF18D{porcentage}%"
+  BLOCKS-BUTTON:
+    MATERIAL: "BRICK"
+    TITLE: "&#6BF18Dʙʟᴏᴄᴋѕ"
+    LORE:
+      - "&7Sell blocks and placeable items to"
+      - "&7upgrade your sell multiplier!"
+      - ""
+      - "&7Progress to &f{next_multiplier}"
+      - "{porcentage_level} &#6BF18D{porcentage}%"
+
+WORTH-MENU:
+  TITLE: "&8ɪᴛᴇᴍ ᴘʀɪᴄᴇѕ"
+  FORMAT: "&7Worth: &#6BF18D${price}"
+  SORT-BUTTON:
+    TITLE: "&#6BF18DSort"
+    MATERIAL: "CAULDRON"
+
+TPA-CONFIRM-MENU:
+  TITLE: "&8ᴄᴏɴꜰɪʀᴍ ᴛᴘᴀ {here}"
+  SIZE: 27
+  BUTTONS:
+    CANCEL:
+      MATERIAL: "RED_STAINED_GLASS_PANE"
+      NAME: "&cᴄᴀɴᴄᴇʟ"
+      LORE:
+        - "&fᴄʟɪᴄᴋ ᴛᴏ ᴄᴀɴᴄᴇʟ"
+    CONFIRM:
+      MATERIAL: "LIME_STAINED_GLASS_PANE"
+      NAME: "&#6BF18Dᴄᴏɴꜰɪʀᴍ"
+      LORE:
+        - "&fᴄʟɪᴄᴋ ᴛᴏ ᴄᴏɴꜰɪʀᴍ"
+    PLAYER:
+      MATERIAL: "PLAYER_HEAD"
+      NAME: "&#6BF18Dᴘʟᴀʏᴇʀ"
+      LORE:
+        - "&7{player}"
+    LOCATION:
+      NAME: "&#6BF18Dʟᴏᴄᴀᴛɪᴏɴ"
+      MATERIAL: "GRASS_BLOCK"
+      LORE:
+        - "&7{world}"
+    REGION:
+      NAME: "&#6BF18Dʀᴇɢɪᴏɴ"
+      MATERIAL: "FEATHER"
+      LORE:
+        - "&7NA East (&#37BFF9${ping}ms&7)"
+
+BOUNTIES-MENU:
+  TITLE: "&8ʙᴏᴜɴᴛɪᴇѕ"
+  SIZE: 54
+  MAX-ITEMS-PER-PAGE: 45
+  BOUNTY-BUTTON:
+    MATERIAL: "PLAYER_HEAD"
+    NAME: "&#6BF18D{player}"
+    LORE:
+      - "&fBounty: &7${price}"
+  REFRESH-BUTTON:
+    SLOT: 49
+    MATERIAL: "SKELETON_SKULL"
+    NAME: "&#6BF18Dʙᴏᴜɴᴛɪᴇѕ"
+    LORE:
+      - "&fClick to refresh"
+      - ""
+      - "&7Set a bounty using this:"
+      - "&7/bounty add (player) (amount)"
+
+BOUNTY-CONFIRM-MENU:
+  TITLE: "&8ᴄᴏɴꜰɪʀᴍ ʙᴏᴜɴᴛʏ"
+  SIZE: 27
+  CANCEL-BUTTON:
+    MATERIAL: RED_STAINED_GLASS_PANE
+    NAME: "&#FC0000ᴄᴀɴᴄᴇʟ"
+    LORE:
+      - "&7Click to cancel the bounty adding!"
+  PLAYER-BUTTON:
+    MATERIAL: PLAYER_HEAD
+    NAME: "&#6BF18D{player}"
+    LORE:
+      - "&fYou're going to set &#6BF18D{amount}"
+  CONFIRM-BUTTON:
+    MATERIAL: LIME_STAINED_GLASS_PANE
+    NAME: "&#6BF18Dᴄᴏɴꜰɪʀᴍ"
+    LORE:
+      - "&7Click to confirm to add {amount} bounty!"
+
+SELL-HISTORY-MENU:
+  TITLE: "&8ѕᴇʟʟ ʜɪѕᴛᴏʀʏ"
+  SIZE: 54
+  MAX-ITEMS-PER-PAGE: 45
+  BUTTONS:
+    SORT:
+      MATERIAL: "ANVIL"
+      NAME: "&#6BF18DSort"
+      LORE:
+        - "&fClick to sort"
+        - ""
+        - "&7({sort_state})"
+      SLOT: 49
+    MATERIAL-ITEM:
+      LORE:
+        - "&fTotal price: &#6BF18D{price}"
+        - "&fTotal amount: {amount}"
+
+BILLFORD-MENU:
+  TITLE: "&8ʙɪʟʟꜰᴏʀᴅ"
+  SIZE: 54
+  TRADE-BUTTON:
+    MATERIAL: "EMERALD"
+    NAME: "&#6BF18DTrade with Billford"
+    LORE:
+      - ""
+  CONFIRM-TRADE-BUTTON:
+    MATERIAL: "HOPPER"
+    NAME: "&8ᴛʀᴀᴅᴇ"
+    LORE:
+      - "&fClick to confirm the trade"
+      - ""
+      - "&7(you need the items in your inventory)"
+
+PURCHASE-SHOP-MENU:
+  TITLE: "&8ᴄᴏɴꜰɪʀᴍᴀᴛɪᴏɴ ᴍᴇɴᴜ"
+  SIZE: 27
+  BUTTONS:
+    MAIN:
+      SLOT: 13
+      LORE:
+        MONEY: "&fʙᴜʏ ᴘʀɪᴄᴇ: &#6BF18D${price}"
+        SHARD: "&fʙᴜʏ ᴘʀɪᴄᴇ: &5${price}x &lShards"
+        DEFAULT: "&fʙᴜʏ ᴘʀɪᴄᴇ: &#6BF18D${price}"
+
+    CANCEL:
+      SLOT: 21
+      MATERIAL: "RED_STAINED_GLASS_PANE"
+      NAME: "&cᴄᴀɴᴄᴇʟ"
+      LORE: "&fᴄʟɪᴄᴋ ᴛᴏ ᴄᴀɴᴄᴇʟ"
+
+    CONFIRM:
+      SLOT: 23
+      MATERIAL: "LIME_STAINED_GLASS_PANE"
+      NAME: "&#6BF18Dᴄᴏɴꜰɪʀᴍ"
+      LORE: "&fᴄʟɪᴄᴋ ᴛᴏ ʙᴜʏ"
+
+    QUANTITY_ADJUST:
+      ADD:
+        MATERIAL: "LIME_STAINED_GLASS_PANE"
+        ADD_1:
+          SLOT: 15
+          NAME: "&#6BF18Dᴀᴅᴅ 1"
+          INCREMENT: 1
+        ADD_10:
+          SLOT: 16
+          NAME: "&#6BF18Dᴀᴅᴅ 10"
+          INCREMENT: 10
+        SET_64:
+          SLOT: 17
+          NAME: "&#6BF18Dѕᴇᴛ ᴛᴏ 64"
+          INCREMENT: 64
+
+      REMOVE:
+        MATERIAL: "RED_STAINED_GLASS_PANE"
+        REMOVE_1:
+          SLOT: 11
+          NAME: "&cʀᴇᴍᴏᴠᴇ 1"
+          DECREMENT: 1
+        REMOVE_10:
+          SLOT: 10
+          NAME: "&cʀᴇᴍᴏᴠᴇ 10"
+          DECREMENT: 10
+        REMOVE_64:
+          SLOT: 9
+          NAME: "&cʀᴇᴍᴏᴠᴇ 64"
+          DECREMENT: 64
+
+  RESTRICTIONS:
+    TOTEM_OF_UNDYING:
+      MAX_QUANTITY: 1
+      MIN_QUANTITY: 1
+      HIDE_QUANTITY_BUTTONS: true
+    ENDER_PEARL:
+      MAX_QUANTITY: 64
+      MIN_QUANTITY: 1
+    DIAMOND_SWORD:
+      MAX_QUANTITY: 1
+      MIN_QUANTITY: 1
+      HIDE_QUANTITY_BUTTONS: true
+    DIAMOND_CHESTPLATE:
+      MAX_QUANTITY: 1
+      MIN_QUANTITY: 1
+      HIDE_QUANTITY_BUTTONS: true
+    DIAMOND_LEGGINGS:
+      MAX_QUANTITY: 1
+      MIN_QUANTITY: 1
+      HIDE_QUANTITY_BUTTONS: true
+    DIAMOND_BOOTS:
+      MAX_QUANTITY: 1
+      MIN_QUANTITY: 1
+      HIDE_QUANTITY_BUTTONS: true
+    DIAMOND_HELMET:
+      MAX_QUANTITY: 1
+      MIN_QUANTITY: 1
+      HIDE_QUANTITY_BUTTONS: true
+    DEFAULT:
+      MAX_QUANTITY: 64
+      MIN_QUANTITY: 1
+
+  MESSAGES:
+    SUCCESS:
+      MONEY: "&7You bought &e{quantity} {item-name}&7 for &#6BF18D${amount}"
+      SHARDS: "&7You bought {item-name}&7 for &5{amount} shards"
+    ERROR:
+      NO_MONEY: "&cʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴇɴᴏᴜɢʜ ᴍᴏɴᴇʏ."
+      NO_SHARDS: "&cʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴇɴᴏᴜɢʜ ѕʜᴀʀᴅѕ."
+      FULL_INVENTORY: "&cʏᴏᴜʀ ɪɴᴠᴇɴᴛᴏʀʏ ɪѕ ꜰᴜʟʟ."
+
+PAY-CONFIRM-MENU:
+  TITLE: "&8ᴄᴏɴꜰɪʀᴍ ᴘᴀʏᴍᴇɴᴛ"
+  SIZE: 27
+  CONFIRM-BUTTON:
+    TITLE: "&#6BF18Dᴄᴏɴꜰɪʀᴍ"
+    MATERIAL: "LIME_STAINED_GLASS_PANE"
+    LORE:
+      - "&7Click to confirm to pay {amount}!"
+  CANCEL-BUTTON:
+    TITLE: "&#FC0000ᴄᴀɴᴄᴇʟ"
+    MATERIAL: "RED_STAINED_GLASS_PANE"
+    LORE:
+      - "&7Click to cancel"
+  PLAYER-BUTTON:
+    TITLE: "&#6BF18D{player}"
+    MATERIAL: "PLAYER_HEAD"
+
+SERVER-INFO-MENU:
+  TITLE: "&8ѕᴇʀᴠᴇʀ ɪɴꜰᴏ"
+  SIZE: 27
+  BUTTONS:
+    SERVER:
+      MATERIAL: "LANTERN"
+      SLOT: 10
+      NAME: "&#37BFF9LinearSMP"
+      LORE:
+        - "&fBuild a base, fight players,"
+        - "&fand become the richest."
+        - ""
+        - "&#37BFF9PVP: &cEnabled"
+        - "&#37BFF9Difficulty: &cHard"
+        - "&#37BFF9keepInventory: &cFalse"
+    ECONOMY:
+      MATERIAL: "GOLD_INGOT"
+      SLOT: 11
+      NAME: "&#37BFF9ᴇᴄᴏɴᴏᴍʏ"
+      LORE:
+        - "&fYou can earn server money by selling items in game."
+        - "&fThis allows you to buy better things like armor and pvp gear."
+        - ""
+        - "&#37BFF9Commands: &f/sell"
+    RULES:
+      MATERIAL: "KNOWLEDGE_BOOK"
+      SLOT: 12
+      NAME: "&#37BFF9ʀᴜʟᴇѕ"
+      LORE:
+        - "&fTo keep the community safe, everyone must"
+        - "&ffollow the rules or be subject to punishment."
+        - ""
+        - "&#37BFF9Command: &f/rules"
+    LEADERBOARDS:
+      MATERIAL: "CLOCK"
+      SLOT: 13
+      NAME: "&#37BFF9ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅѕ"
+      LORE:
+        - "&fLook at the top players and"
+        - "&fcompete for the top spots."
+        - ""
+        - "&#37BFF9Command: &f/leaderboards"
+    SHARDS:
+      MATERIAL: "AMETHYST_SHARD"
+      SLOT: 14
+      NAME: "&#37BFF9ᴀꜰᴋ ѕʜᴀʀᴅѕ"
+      LORE:
+        - "&fYou can earn shards by sitting idle, then"
+        - "&fbuy things like spawners, keys, and more."
+        - ""
+        - "&#37BFF9Command: &f/afk"
+    SETTINGS:
+      MATERIAL: "BLUE_DYE"
+      SLOT: 15
+      NAME: "&#37BFF9ѕᴇᴛᴛɪɴɢѕ"
+      LORE:
+        - "&fYou can change certain settings"
+        - "&fbased on your preferences."
+        - ""
+        - "&#37BFF9Command: &f/settings"
+    RTP:
+      MATERIAL: "OAK_SAPLING"
+      SLOT: 16
+      NAME: "&#37BFF9ʀᴀɴᴅᴏᴍ ᴛᴇʟᴇᴘᴏʀᴛ"
+      LORE:
+        - "&fUse the random teleport to"
+        - "&fget far away from spawn."
+        - ""
+        - "&#37BFF9Overworld: &f5k x 5k"
+        - "&#37BFF9Nether: &f7.5k x 7.5k"
+        - "&#37BFF9End: &f25k x 25k"
+        - ""
+        - "&#37BFF9Command: &f/rtp"
+
+RULES-MENU:
+  TITLE: "&8ʀᴜʟᴇѕ"
+  SIZE: 27
+  BUTTONS:
+    RULE_1:
+      MATERIAL: "KNOWLEDGE_BOOK"
+      SLOT: 12
+      NAME: "&#37BFF9Server Rules"
+      LORE:
+        - "&#37BFF9● &fNo Hacked Clients"
+        - "&#37BFF9● &fNo Movement Mods"
+        - "&#37BFF9● &fNo Inventory Mods"
+        - "&#37BFF9● &fNo Health Indicators"
+        - "&#37BFF9● &fNo Radar"
+        - "&#37BFF9● &fNo Freecam"
+        - "&#37BFF9● &fNo Auto Place"
+        - "&#37BFF9● &fNo Easy Place"
+        - "&#37BFF9● &fNo Macros or Scripts"
+        - "&#37BFF9● &fNo Abusing bugs"
+        - "&#37BFF9● &fNo Using dupe methods"
+        - "&#37BFF9● &fNo Irl trading"
+        - "&#37BFF9● &fNo Invite Rewards"
+        - "&#37BFF9● &fNo Cross Server Trading"
+        - "&#37BFF9● &fNo Finding or Using the seed"
+        - "&#37BFF9● &fNo Using More Than 5 Accounts"
+        - "&#37BFF9● &fNo Mouse Tweaks / Scrollers"
+        - "&#37BFF9● &fNo Nitro Boost Rewards"
+        - "&#37BFF9● &fNo Crafting Modifications"
+        - "&#37BFF9● &fNo Staff Impersonation"
+        - "&#37BFF9● &fNo External Gambling"
+    RULE_2:
+      MATERIAL: "KNOWLEDGE_BOOK"
+      SLOT: 14
+      NAME: "&#37BFF9&lChat Rules"
+      LORE:
+        - ""
+        - "&#37BFF9● &fNo Spamming or getting others to spam"
+        - "&#37BFF9● &fNo Harassing"
+        - "&#37BFF9● &fNo Advertising or Promotion"
+        - "&#37BFF9● &fNo Discrimination or Hate Speech"
+        - "&#37BFF9● &fNo Death Threats"
+        - "&#37BFF9● &fNo Sharing Others Private Information"
+        - "&#37BFF9● &fNo Pretending to be someone else"
+        - "&#37BFF9● &fNo Ban Evasion"
+        - "&#37BFF9● &fNo Lying to Staff Members"
+        - "&#37BFF9● &fReport All Bugs, Glitches, and Cheaters"
+        - "  &fin the discord (&#37BFF9https://discord.gg/nR5BYArsZA&f)"
+
+AFK-MENU:
+  TITLE: "&8ᴀꜰᴋ ᴀʀᴇᴀѕ"
+  SIZE: 54
+  RANDOM-BUTTON:
+    SLOT: 49
+    MATERIAL: "AMETHYST_BLOCK"
+    DISPLAY-NAME: "&#A303F9ᴀꜰᴋ"
+    LORE:
+      - "&fClick to teleport to a random afk area"
+  AREAS:
+    "1":
+      SLOT: 0
+      MATERIAL: "ITEM_FRAME"
+      DISPLAY-NAME: "&#A303F9ᴀꜰᴋ #1"
+      LORE:
+        - "&8{players}/200"
+        - "&7Click to got to this"
+        - "&7Afk zone area."
+      CUBOID: "afk1"
+      LOCATION: 1
+    "2":
+      SLOT: 1
+      MATERIAL: "ITEM_FRAME"
+      DISPLAY-NAME: "&#A303F9ᴀꜰᴋ #2"
+      LORE:
+        - "&8{players}/200"
+        - "&7Click to got to this"
+        - "&7Afk zone area."
+      CUBOID: "afk2"
+      LOCATION: 2
+
+SPAWN-MENU:
+  TITLE: "&8ѕᴘᴀᴡɴ ᴀʀᴇᴀѕ"
+  SIZE: 54
+  RANDOM-BUTTON:
+    SLOT: 49
+    MATERIAL: "LIGHT_BLUE_GLAZED_TERRACOTTA"
+    DISPLAY-NAME: "&#37BFF9ѕᴘᴀᴡɴ"
+    LORE:
+      - "&fClick to teleport to a random spawn area"
+  AREAS:
+    "1":
+      SLOT: 0
+      MATERIAL: "ITEM_FRAME"
+      DISPLAY-NAME: "&#37BFF9ѕᴘᴀᴡɴ #1"
+      LORE:
+        - "&8{players}/200"
+        - "&7Click to got to this"
+        - "&7Spawn area."
+      CUBOID: "spawn1"
+      LOCATION: 1
+    "2":
+      SLOT: 1
+      MATERIAL: "ITEM_FRAME"
+      DISPLAY-NAME: "&#37BFF9ѕᴘᴀᴡɴ #2"
+      LORE:
+        - "&8{players}/200"
+        - "&7Click to got to this"
+        - "&7Spawn area."
+      CUBOID: "spawn2"
+      LOCATION: 2

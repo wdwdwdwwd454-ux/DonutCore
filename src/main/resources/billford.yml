@@ -1,0 +1,24 @@
+CURRENT: 2
+
+COUNTDOWN:
+  ENABLED: true
+  START_DATE: '2026-02-5 00:00:00'
+  INTERVAL_DAYS: 3 # Every how many days the billford increments.
+
+BILLFORD:
+  '1':
+    ITEM_1: # 1 to 9
+      SLOT: 1
+      MATERIAL: NETHERITE_INGOT
+      QUANTITY: 1
+    REWARD:
+      MATERIAL: PISTON
+      QUANTITY: 64
+  '2':
+    ITEM_1:
+      SLOT: 1
+      MATERIAL: DIAMOND
+      QUANTITY: 3
+    REWARD:
+      MATERIAL: PISTON
+      QUANTITY: 64

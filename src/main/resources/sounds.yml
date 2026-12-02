@@ -1,0 +1,53 @@
+MENUS:
+  BUTTON-CLICK: "minecraft:ui.button.click|1.0|1.0"
+  PAGE-TURN: "minecraft:item.book.page_turn|2.0|0.1"
+
+SPAWN:
+  SLIME-JUMP: "minecraft:entity.slime.jump|1.0|1.0"
+
+SELL:
+  LEVEL-UP: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+  SOUND: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+
+AMETHYST:
+  EXPIRED: "minecraft:entity.item.break|1.0|1.0"
+  BREAK: "minecraft:block.amethyst_block.break|1.0|1.0"
+
+COMMANDS:
+  ERROR: "minecraft:entity.villager.no|1.0|1.0"
+
+PAY:
+  SUCCESS-SENDER: "minecraft:entity.experience_orb.pickup|0.5|1.0"
+  SUCCESS-RECEIVER: "minecraft:entity.experience_orb.pickup|0.5|1.0"
+
+BUCKET:
+  FILL: "minecraft:item.bucket.fill|1.0|1.0"
+
+TPAUTO:
+  ACTIVATE: "minecraft:block.beacon.activate|1.0|1.0"
+  DEACTIVATE: "minecraft:block.beacon.deactivate|1.0|1.0"
+
+TPA:
+  REQUEST-RECEIVED: "minecraft:block.note_block.chime|1.0|1.0"
+  REQUEST-SENT: "minecraft:block.note_block.bit|1.0|1.0"
+  REQUEST-SENT-EXTRA: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+  NO-REQUEST: "minecraft:entity.ender_pearl.throw|1.0|1.0"
+  CONFIRM: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+
+TELEPORT:
+  SUCCESS: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+  COUNTDOWN: "minecraft:entity.enderman.teleport|1.0|1.0"
+  CANCELLED: "minecraft:entity.villager.no|1.0|1.0"
+
+SHOP:
+  NO-MONEY: "minecraft:entity.villager.no|1.0|1.0"
+  BUY-SUCCESS: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+
+DRILL:
+  ITEM-BREAK: "minecraft:entity.item.break|1.0|1.0"
+  AMETHYST-BREAK: "minecraft:block.amethyst_block.break|1.0|1.0"
+
+ENDER_CHEST:
+  OPEN: "minecraft:block.ender_chest.open|1.0|1.0"
+  CLOSE: "minecraft:block.ender_chest.close|1.0|1.0"
+

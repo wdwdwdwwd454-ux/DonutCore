@@ -1,0 +1,24 @@
+# Example extra shop file. Copy and rename to add more shops (up to EXTRA-10).
+# You can define categories and their menus here; they are merged into shop.yml.
+CATEGORIES:
+  EXTRA-5:
+    ENABLED: false
+    MATERIAL: DIAMOND
+    DISPLAY-NAME: "&#6BF18Dᴇxᴛʀᴀ ѕʜᴏᴘ"
+    SLOT: 23
+    LORE:
+      - "&fClick to view the extra shop"
+    OPEN-MENU: "{extra-5-menu}"
+
+EXTRA-5-MENU:
+  TITLE: "&8ᴇxᴛʀᴀ - ѕʜᴏᴘ"
+  SIZE: 27
+  BACK-BUTTON-SLOT: 18
+  DIAMOND-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: DIAMOND
+    DISPLAY-NAME: "&bDiamond"
+    SLOT: 9
+    PRICE-PER-UNIT: 500.0
+    LORE:
+      - "&fBuy price: &#6BF18D$500"

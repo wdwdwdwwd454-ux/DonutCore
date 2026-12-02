@@ -1,0 +1,244 @@
+# Amethyst Tools - rebranded for DonutCore
+# Tools are timer-based (expire after configured duration).
+tools:
+  drill:
+    material: NETHERITE_PICKAXE
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ᴅʀɪʟʟ"
+    enchantments: ["EFFICIENCY:5", "UNBREAKING:3", "MENDING:1"]
+    mode: time
+    radius: 1
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  sellaxe:
+    material: NETHERITE_AXE
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ѕᴇʟʟ ᴀxᴇ"
+    enchantments: ["EFFICIENCY:5", "UNBREAKING:3", "MENDING:1"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  drill-timebased:
+    material: NETHERITE_PICKAXE
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ᴅʀɪʟʟ"
+    enchantments: ["EFFICIENCY:5", "UNBREAKING:3"]
+    mode: time
+    radius: 1
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  shovel:
+    material: NETHERITE_SHOVEL
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ sʜᴏᴠᴇʟ"
+    enchantments: ["EFFICIENCY:5", "UNBREAKING:3", "MENDING:1"]
+    mode: time
+    radius: 1
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  shovel-timebased:
+    material: NETHERITE_SHOVEL
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ sʜᴏᴠᴇʟ"
+    enchantments: ["EFFICIENCY:5", "UNBREAKING:3"]
+    mode: time
+    radius: 1
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  tree-chopper:
+    material: NETHERITE_AXE
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ᴛʀᴇᴇ ᴄʜᴏᴘᴘᴇʀ"
+    enchantments: ["EFFICIENCY:5", "UNBREAKING:3"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  tree-chopper-timebased:
+    material: NETHERITE_AXE
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ᴛʀᴇᴇ ᴄʜᴏᴘᴘᴇʀ"
+    enchantments: ["EFFICIENCY:5", "UNBREAKING:3"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  nether-hoe:
+    material: NETHERITE_HOE
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ɴᴇᴛʜᴇʀɪᴛᴇ ʜᴏᴇ"
+    enchantments: ["EFFICIENCY:5", "UNBREAKING:3"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  nether-hoe-timebased:
+    material: NETHERITE_HOE
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ɴᴇᴛʜᴇʀɪᴛᴇ ʜᴏᴇ"
+    enchantments: ["EFFICIENCY:5", "UNBREAKING:3"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  water-bucket:
+    material: WATER_BUCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ᴡᴀᴛᴇʀ ʙᴜᴄᴋᴇᴛ"
+    enchantments: ["UNBREAKING:1"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  water-bucket-timebased:
+    material: WATER_BUCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ᴡᴀᴛᴇʀ ʙᴜᴄᴋᴇᴛ"
+    enchantments: []
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  lava-bucket:
+    material: LAVA_BUCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ʟᴀᴠᴀ ʙᴜᴄᴋᴇᴛ"
+    enchantments: ["UNBREAKING:1"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  lava-bucket-timebased:
+    material: LAVA_BUCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ʟᴀᴠᴀ ʙᴜᴄᴋᴇᴛ"
+    enchantments: []
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  water-drain-bucket:
+    material: BUCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ᴡᴀᴛᴇʀ ᴅʀᴀɪɴ ʙᴜᴄᴋᴇᴛ"
+    enchantments: ["UNBREAKING:1"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  water-drain-bucket-timebased:
+    material: BUCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ᴡᴀᴛᴇʀ ᴅʀᴀɪɴ ʙᴜᴄᴋᴇᴛ"
+    enchantments: ["UNBREAKING:1"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  lava-drain-bucket:
+    material: BUCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ʟᴀᴠᴀ ᴅʀᴀɪɴ ʙᴜᴄᴋᴇᴛ"
+    enchantments: ["UNBREAKING:1"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  lava-drain-bucket-timebased:
+    material: BUCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ʟᴀᴠᴀ ᴅʀᴀɪɴ ʙᴜᴄᴋᴇᴛ"
+    enchantments: ["UNBREAKING:1"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  fluid-drain-bucket:
+    material: BUCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ꜰʟᴜɪᴅ ᴅʀᴀɪɴ ʙᴜᴄᴋᴇᴛ"
+    enchantments: ["UNBREAKING:1"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  fluid-drain-bucket-timebased:
+    material: BUCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ꜰʟᴜɪᴅ ᴅʀᴀɪɴ ʙᴜᴄᴋᴇᴛ"
+    enchantments: ["UNBREAKING:1"]
+    mode: time
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  rocket:
+    material: FIREWORK_ROCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ʀᴏᴄᴋᴇᴛ"
+    enchantments: ["MENDING:1"]
+    mode: time
+    speed: 3
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  rocket-timebased:
+    material: FIREWORK_ROCKET
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ʀᴏᴄᴋᴇᴛ"
+    enchantments: ["MENDING:1"]
+    mode: time
+    speed: 3
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  jump-feather:
+    material: FEATHER
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ᴊᴜᴍᴘ ꜰᴇᴀᴛʜᴇʀ"
+    enchantments: []
+    mode: time
+    boost: 1.5
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+  jump-feather-timebased:
+    material: FEATHER
+    name: "#a503fcᴀᴍᴇᴛʜʏsᴛ ᴊᴜᴍᴘ ꜰᴇᴀᴛʜᴇʀ"
+    enchantments: ["UNBREAKING:1"]
+    mode: time
+    boost: 1.5
+    lore:
+      - ''
+      - ' #a503fc❙ &fᴛɪᴍᴇ ʟᴇғᴛ: #a503fc%timer%'
+      - ' #a503fc❙ &fʟᴀsᴛ ᴜsᴇᴅ ʙʏ: #a503fc%lastusedby%'
+      - ''
+
+settings:
+  default-time-seconds: 86400
